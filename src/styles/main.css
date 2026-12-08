@@ -1,0 +1,7 @@
+@layer reset, base, overrides;
+@import "reset.css";
+
+.wrapper {
+    width: clamp(320px, 90vw, 1200px);
+    margin-inline: auto;
+}

@@ -1,0 +1,54 @@
+@layer reset {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  :root {
+    color-scheme: light dark;
+    /* Automatic system dark mode */
+    --bg: light-dark(#ffffff, #121212);
+    --text: light-dark(#1a1a1a, #ededed);
+    --accent: oklch(62% 0.21 255);
+    /* Perceptually uniform modern color */
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+    /* Fluid scaling */
+    line-height: 1.6;
+  }
+
+  /* 2. Minimalist Centered Content Column */
+  main {
+    width: min(65ch, 100% - 2rem);
+    margin-inline: auto;
+    padding-block: 3rem;
+  }
+
+  /* 3. Responsive Media & Clean Typography */
+  img,
+  picture,
+  video {
+    max-width: 100%;
+    display: block;
+  }
+
+  h1,
+  h2,
+  h3 {
+    line-height: 1.2;
+    text-wrap: balance;
+    /* Prevents awkward single-word orphans */
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+}

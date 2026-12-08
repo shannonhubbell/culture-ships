@@ -1,0 +1,2004 @@
+[
+    {
+        "id": "bora-horza-gobuchul",
+        "name": "Bora Horza Gobuchul",
+        "books": ["consider-phlebas"],
+        "civilisation": "Culture",
+        "type": "GSV",
+        "class": "Ocean, later Range",
+        "notes": "Named by the Mind at the centre of the book, after its rescue and emplacement in a GSV."
+    },
+    {
+        "id": "determinist",
+        "name": "Determinist",
+        "books": ["consider-phlebas"],
+        "civilisation": "Culture",
+        "type": "GSV",
+        "class": "System",
+        "notes": "Largest GSV class built; multiple separate hulls. Population 6 billion."
+    },
+    {
+        "id": "eschatologist",
+        "name": "Eschatologist",
+        "books": ["consider-phlebas"],
+        "civilisation": "Culture",
+        "type": "GSV",
+        "class": "Ocean",
+        "notes": "Temporary name. Comparatively small GSV class designed for combat and military manufacturing."
+    },
+    {
+        "id": "irregular-apocalypse",
+        "name": "Irregular Apocalypse",
+        "books": ["consider-phlebas"],
+        "civilisation": "Culture",
+        "type": "GSV"
+    },
+    {
+        "id": "no-more-mr-nice-guy",
+        "name": "No More Mr Nice Guy",
+        "books": ["consider-phlebas"],
+        "civilisation": "Culture",
+        "type": "GSV"
+    },
+    {
+        "id": "profit-margin",
+        "name": "Profit Margin",
+        "books": ["consider-phlebas"],
+        "civilisation": "Culture",
+        "type": "LSV"
+    },
+    {
+        "id": "nervous-energy",
+        "name": "Nervous Energy",
+        "books": ["consider-phlebas"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "class": "Mountain"
+    },
+    {
+        "id": "prosthetic-conscience",
+        "name": "Prosthetic Conscience",
+        "books": ["consider-phlebas"],
+        "civilisation": "Culture",
+        "type": "GCU"
+    },
+    {
+        "id": "revisionist",
+        "name": "Revisionist",
+        "books": ["consider-phlebas"],
+        "civilisation": "Culture",
+        "type": "ROU",
+        "class": "Killer"
+    },
+    {
+        "id": "trade-surplus",
+        "name": "Trade Surplus",
+        "books": ["consider-phlebas"],
+        "civilisation": "Culture",
+        "type": "ROU",
+        "class": "Killer"
+    },
+    {
+        "id": "the-ends-of-invention",
+        "name": "The Ends Of Invention",
+        "books": ["consider-phlebas"],
+        "civilisation": "Culture",
+        "status": ["Ulterior"],
+        "type": "GSV",
+        "notes": "Discharged from Culture service with its Minds removed; used as a neutral vessel to evacuate Vavatch Orbital."
+    },
+    {
+        "id": "the-hand-of-god-137",
+        "name": "The Hand of God 137",
+        "books": ["consider-phlebas"],
+        "civilisation": "Idiran",
+        "type": "Light Cruiser"
+    },
+    {
+        "id": "clear-air-turbulence",
+        "name": "Clear Air Turbulence",
+        "books": ["consider-phlebas"],
+        "civilisation": "Non-aligned",
+        "status": ["Ex-Hronish"],
+        "type": "Armoured assault",
+        "notes": "Pirate ship and one of the book's main settings. Named after an Ian Gillan Band album."
+    },
+    {
+        "id": "control-surface",
+        "name": "Control Surface",
+        "books": ["consider-phlebas"],
+        "civilisation": "Non-aligned",
+        "notes": "Third ship of Ghalssel's Raiders; mentioned only in the appendices."
+    },
+    {
+        "id": "cargo-cult",
+        "name": "Cargo Cult",
+        "books": ["the-player-of-games"],
+        "civilisation": "Culture",
+        "type": "GSV"
+    },
+    {
+        "id": "little-rascal",
+        "name": "Little Rascal",
+        "books": ["the-player-of-games"],
+        "civilisation": "Culture",
+        "type": "GSV",
+        "class": "Plate",
+        "notes": "Focused on throughput (ship construction and crewing) rather than accommodation. Population 250 million."
+    },
+    {
+        "id": "so-much-for-subtlety",
+        "name": "So Much For Subtlety",
+        "books": ["the-player-of-games"],
+        "civilisation": "Culture",
+        "type": "GSV",
+        "class": "Range"
+    },
+    {
+        "id": "unfortunate-conflict-of-evidence",
+        "name": "Unfortunate Conflict Of Evidence",
+        "books": ["the-player-of-games"],
+        "civilisation": "Culture",
+        "type": "GSV"
+    },
+    {
+        "id": "youthful-indiscretion",
+        "name": "Youthful Indiscretion",
+        "books": ["the-player-of-games"],
+        "civilisation": "Culture",
+        "type": "GSV"
+    },
+    {
+        "id": "flexible-demeanour",
+        "name": "Flexible Demeanour",
+        "books": ["the-player-of-games"],
+        "civilisation": "Culture",
+        "type": "GCU"
+    },
+    {
+        "id": "just-read-the-instructions",
+        "name": "Just Read The Instructions",
+        "books": ["the-player-of-games"],
+        "civilisation": "Culture",
+        "type": "GCU"
+    },
+    {
+        "id": "of-course-i-still-love-you",
+        "name": "Of Course I Still Love You",
+        "books": ["the-player-of-games"],
+        "civilisation": "Culture",
+        "type": "GCU"
+    },
+    {
+        "id": "zealot",
+        "name": "Zealot",
+        "books": ["the-player-of-games"],
+        "civilisation": "Culture",
+        "type": "ROU",
+        "demilitarised": true
+    },
+    {
+        "id": "limiting-factor",
+        "name": "Limiting Factor",
+        "books": ["the-player-of-games"],
+        "civilisation": "Culture",
+        "type": "GOU",
+        "demilitarised": true,
+        "class": "Murderer",
+        "notes": "Gurgeh's ship to the Empire of Azad. Nominally demilitarised but keeps part of its main armament."
+    },
+    {
+        "id": "gunboat-diplomat",
+        "name": "Gunboat Diplomat",
+        "books": ["the-player-of-games"],
+        "civilisation": "Culture",
+        "type": "LOU"
+    },
+    {
+        "id": "kiss-my-ass",
+        "name": "Kiss My Ass",
+        "books": ["the-player-of-games"],
+        "civilisation": "Culture",
+        "type": "Superlifter",
+        "class": "River",
+        "notes": "Accelerates the Limiting Factor for its rendezvous with the Little Rascal."
+    },
+    {
+        "id": "prime-mover",
+        "name": "Prime Mover",
+        "books": ["the-player-of-games"],
+        "civilisation": "Culture",
+        "type": "Superlifter",
+        "notes": "Decelerates the Limiting Factor when it leaves the Little Rascal."
+    },
+    {
+        "id": "screw-loose",
+        "name": "Screw Loose",
+        "books": ["the-player-of-games"],
+        "civilisation": "Culture",
+        "type": "Clipper"
+    },
+    {
+        "id": "invincible",
+        "name": "Invincible",
+        "books": ["the-player-of-games"],
+        "civilisation": "Azadian",
+        "type": "Battlecruiser",
+        "notes": "Flagship of the Empire of Azad."
+    },
+    {
+        "id": "bad-for-business",
+        "name": "Bad For Business",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GSV"
+    },
+    {
+        "id": "ablation",
+        "name": "Ablation",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Named only in chapter titles; built by the Infracaninophile manufactory, Yinang Orbital."
+    },
+    {
+        "id": "arbitrary",
+        "name": "Arbitrary",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "class": "Escarpment",
+        "notes": "The only ship in the book to actually appear; one of its main settings."
+    },
+    {
+        "id": "arrested-development",
+        "name": "Arrested Development",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Named only in chapter titles; built by the Infracaninophile manufactory, Yinang Orbital."
+    },
+    {
+        "id": "a-series-of-unlikely-explanations",
+        "name": "A Series Of Unlikely Explanations",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU"
+    },
+    {
+        "id": "a-ship-with-a-view",
+        "name": "A Ship With A View",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Named only in chapter titles; built by the Infracaninophile manufactory, Yinang Orbital."
+    },
+    {
+        "id": "big-sexy-beast",
+        "name": "Big Sexy Beast",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU"
+    },
+    {
+        "id": "boo",
+        "name": "Boo!",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU"
+    },
+    {
+        "id": "cantankerous",
+        "name": "Cantankerous",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU"
+    },
+    {
+        "id": "credibility-problem",
+        "name": "Credibility Problem",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Named only in chapter titles; built by the Infracaninophile manufactory, Yinang Orbital."
+    },
+    {
+        "id": "dramatic-exit",
+        "name": "Dramatic Exit",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Named only in chapter titles; built by the Infracaninophile manufactory, Yinang Orbital."
+    },
+    {
+        "id": "excuses-and-accusations",
+        "name": "Excuses And Accusations",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Named only in chapter titles; built by the Infracaninophile manufactory, Yinang Orbital."
+    },
+    {
+        "id": "funny-it-worked-last-time",
+        "name": "Funny, It Worked Last Time...",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU"
+    },
+    {
+        "id": "god-told-me-to-do-it",
+        "name": "God Told Me To Do It",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Named only in chapter titles; built by the Infracaninophile manufactory, Yinang Orbital."
+    },
+    {
+        "id": "halation-effect",
+        "name": "Halation Effect",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Named only in chapter titles; built by the Infracaninophile manufactory, Yinang Orbital."
+    },
+    {
+        "id": "happy-idiot-talk",
+        "name": "Happy Idiot Talk",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Named only in chapter titles; built by the Infracaninophile manufactory, Yinang Orbital."
+    },
+    {
+        "id": "helpless-in-the-face-of-your-beauty",
+        "name": "Helpless In The Face Of Your Beauty",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Named only in chapter titles; built by the Infracaninophile manufactory, Yinang Orbital."
+    },
+    {
+        "id": "heresiarch",
+        "name": "Heresiarch",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Named only in chapter titles; built by the Infracaninophile manufactory, Yinang Orbital."
+    },
+    {
+        "id": "i-thought-he-was-with-you",
+        "name": "I Thought He Was With You",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU"
+    },
+    {
+        "id": "it-ll-be-over-by-christmas",
+        "name": "It'll Be Over By Christmas",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU"
+    },
+    {
+        "id": "just-another-victim-of-the-ambient-morality",
+        "name": "Just Another Victim Of The Ambient Morality",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Named only in chapter titles; built by the Infracaninophile manufactory, Yinang Orbital."
+    },
+    {
+        "id": "minority-report",
+        "name": "Minority Report",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Named only in chapter titles; built by the Infracaninophile manufactory, Yinang Orbital."
+    },
+    {
+        "id": "never-talk-to-strangers",
+        "name": "Never Talk To Strangers",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU"
+    },
+    {
+        "id": "not-wanted-on-voyage",
+        "name": "Not Wanted On Voyage",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Named only in chapter titles; built by the Infracaninophile manufactory, Yinang Orbital."
+    },
+    {
+        "id": "only-slightly-bent",
+        "name": "Only Slightly Bent",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU"
+    },
+    {
+        "id": "perfidy",
+        "name": "Perfidy",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Named only in chapter titles; built by the Infracaninophile manufactory, Yinang Orbital."
+    },
+    {
+        "id": "sacrificial-victim",
+        "name": "Sacrificial Victim",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Named only in chapter titles; built by the Infracaninophile manufactory, Yinang Orbital."
+    },
+    {
+        "id": "space-monster",
+        "name": "Space Monster",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU"
+    },
+    {
+        "id": "stranger-here-myself",
+        "name": "Stranger Here Myself",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Named only in chapter titles; built by the Infracaninophile manufactory, Yinang Orbital."
+    },
+    {
+        "id": "synchronize-your-dogmas",
+        "name": "Synchronize Your Dogmas",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Named only in chapter titles; built by the Infracaninophile manufactory, Yinang Orbital."
+    },
+    {
+        "id": "thank-you-and-goodnight",
+        "name": "Thank You And Goodnight",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Named only in chapter titles; built by the Infracaninophile manufactory, Yinang Orbital."
+    },
+    {
+        "id": "the-precise-nature-of-the-catastrophe",
+        "name": "The Precise Nature Of The Catastrophe",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Named only in chapter titles; built by the Infracaninophile manufactory, Yinang Orbital."
+    },
+    {
+        "id": "ultimate-ship-the-second",
+        "name": "Ultimate Ship The Second",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU"
+    },
+    {
+        "id": "undesirable-alien",
+        "name": "Undesirable Alien",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Named only in chapter titles; built by the Infracaninophile manufactory, Yinang Orbital."
+    },
+    {
+        "id": "unwitting-accomplice",
+        "name": "Unwitting Accomplice",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Named only in chapter titles; built by the Infracaninophile manufactory, Yinang Orbital."
+    },
+    {
+        "id": "well-i-was-in-the-neighbourhood",
+        "name": "Well I Was In The Neighbourhood",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Named only in chapter titles; built by the Infracaninophile manufactory, Yinang Orbital."
+    },
+    {
+        "id": "you-ll-thank-me-later",
+        "name": "You'll Thank Me Later",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Named only in chapter titles; built by the Infracaninophile manufactory, Yinang Orbital."
+    },
+    {
+        "id": "you-would-if-you-really-loved-me",
+        "name": "You Would If You Really Loved Me",
+        "books": ["the-state-of-the-art"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Named only in chapter titles; built by the Infracaninophile manufactory, Yinang Orbital."
+    },
+    {
+        "id": "congenital-optimist",
+        "name": "Congenital Optimist",
+        "books": ["use-of-weapons"],
+        "civilisation": "Culture",
+        "type": "GSV"
+    },
+    {
+        "id": "size-isn-t-everything",
+        "name": "Size Isn't Everything",
+        "books": ["use-of-weapons"],
+        "civilisation": "Culture",
+        "type": "GSV",
+        "notes": "Over 80 km long."
+    },
+    {
+        "id": "what-are-the-civilian-applications",
+        "name": "What Are the Civilian Applications?",
+        "books": ["use-of-weapons"],
+        "civilisation": "Culture",
+        "type": "GSV",
+        "class": "Continent",
+        "notes": "Limited-edition Prompt subclass; can outrun a Very Fast Picket."
+    },
+    {
+        "id": "just-testing",
+        "name": "Just Testing",
+        "books": ["use-of-weapons"],
+        "civilisation": "Culture",
+        "type": "GCU"
+    },
+    {
+        "id": "sweet-and-full-of-grace",
+        "name": "Sweet and Full of Grace",
+        "books": ["use-of-weapons"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "parent": "size-isn-t-everything"
+    },
+    {
+        "id": "very-little-gravitas-indeed",
+        "name": "Very Little Gravitas Indeed",
+        "books": ["use-of-weapons"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Part of the 'Gravitas' running gag."
+    },
+    {
+        "id": "xenophobe",
+        "name": "Xenophobe",
+        "books": ["use-of-weapons"],
+        "civilisation": "Culture",
+        "type": "ROU",
+        "designation": "VFP",
+        "demilitarised": true,
+        "class": "Torturer"
+    },
+    {
+        "id": "the-anticipation-of-a-new-lover-s-arrival",
+        "name": "The Anticipation Of A New Lover's Arrival",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "GSV",
+        "class": "Plate"
+    },
+    {
+        "id": "death-and-gravity",
+        "name": "Death And Gravity",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "GSV",
+        "notes": "Plays on 'death and taxes'; the Culture has neither taxes nor money."
+    },
+    {
+        "id": "ethics-gradient",
+        "name": "Ethics Gradient",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "GSV",
+        "class": "Range"
+    },
+    {
+        "id": "honest-mistake",
+        "name": "Honest Mistake",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "GSV"
+    },
+    {
+        "id": "limivorous",
+        "name": "Limivorous",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "GSV",
+        "class": "Ocean"
+    },
+    {
+        "id": "uninvited-guest",
+        "name": "Uninvited Guest",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "GSV"
+    },
+    {
+        "id": "use-psychology",
+        "name": "Use Psychology",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "GSV"
+    },
+    {
+        "id": "what-is-the-answer-and-why",
+        "name": "What Is The Answer And Why?",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "GSV"
+    },
+    {
+        "id": "wisdom-like-silence",
+        "name": "Wisdom Like Silence",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "GSV",
+        "class": "Continent",
+        "notes": "Controlled by three Minds."
+    },
+    {
+        "id": "yawning-angel",
+        "name": "Yawning Angel",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "GSV",
+        "class": "Range",
+        "notes": "Top speed 146,000x lightspeed."
+    },
+    {
+        "id": "zero-gravitas",
+        "name": "Zero Gravitas",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "GSV",
+        "notes": "Part of the 'Gravitas' running gag."
+    },
+    {
+        "id": "not-invented-here",
+        "name": "Not Invented Here",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "MSV",
+        "class": "Desert",
+        "notes": "Desert class, formerly a GSV class demoted as ships grew. The book variously calls it an MSV, GSV and LSV."
+    },
+    {
+        "id": "misophist",
+        "name": "Misophist",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "LSV"
+    },
+    {
+        "id": "serious-callers-only",
+        "name": "Serious Callers Only",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "LSV",
+        "class": "Tundra"
+    },
+    {
+        "id": "steely-glint",
+        "name": "Steely Glint",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "GCV",
+        "class": "Plains"
+    },
+    {
+        "id": "different-tan",
+        "name": "Different Tan",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "class": "Mountain"
+    },
+    {
+        "id": "fate-amenable-to-change",
+        "name": "Fate Amenable To Change",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "class": "Escarpment",
+        "parent": "ethics-gradient"
+    },
+    {
+        "id": "grey-area",
+        "name": "Grey Area",
+        "aka": ["Meatfucker"],
+        "books": ["excession", "look-to-windward"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "parent": "honest-mistake",
+        "notes": "Ostracised by other Minds for non-consensual mind-reading of biological people."
+    },
+    {
+        "id": "it-s-character-forming",
+        "name": "It's Character Forming",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "GCU"
+    },
+    {
+        "id": "jaundiced-outlook",
+        "name": "Jaundiced Outlook",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "class": "Ridge",
+        "parent": "sleeper-service"
+    },
+    {
+        "id": "problem-child",
+        "name": "Problem Child",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "class": "Troubadour",
+        "notes": "Early GCU; historical mention only."
+    },
+    {
+        "id": "reasonable-excuse",
+        "name": "Reasonable Excuse",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "GCU"
+    },
+    {
+        "id": "recent-convert",
+        "name": "Recent Convert",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "GCU"
+    },
+    {
+        "id": "tactical-grace",
+        "name": "Tactical Grace",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "class": "Escarpment"
+    },
+    {
+        "id": "unacceptable-behaviour",
+        "name": "Unacceptable Behaviour",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "parent": "sleeper-service"
+    },
+    {
+        "id": "attitude-adjuster",
+        "name": "Attitude Adjuster",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "LOU",
+        "class": "Killer",
+        "parent": "steely-glint",
+        "notes": "Nominally demilitarised but fully armed. Class possibly downgraded from ROU."
+    },
+    {
+        "id": "heavy-messing",
+        "name": "Heavy Messing",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "ROU",
+        "class": "Gangster"
+    },
+    {
+        "id": "killing-time",
+        "name": "Killing Time",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "ROU",
+        "class": "Torturer"
+    },
+    {
+        "id": "frank-exchange-of-views",
+        "name": "Frank Exchange of Views",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "ROU",
+        "class": "Psychopath",
+        "notes": "Nominally demilitarised but fully armed."
+    },
+    {
+        "id": "t3ou-4",
+        "name": "T3OU 4",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "OU",
+        "class": "Type Three",
+        "parent": "sleeper-service",
+        "notes": "Non-standard design based on an Inquisitor-class prototype; semi-slaved AIs rather than independent Minds."
+    },
+    {
+        "id": "t3ou-118",
+        "name": "T3OU 118",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "OU",
+        "class": "Type Three",
+        "parent": "sleeper-service",
+        "notes": "Non-standard design based on an Inquisitor-class prototype; semi-slaved AIs rather than independent Minds."
+    },
+    {
+        "id": "t3ou-736",
+        "name": "T3OU 736",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "OU",
+        "class": "Type Three",
+        "parent": "sleeper-service",
+        "notes": "Non-standard design based on an Inquisitor-class prototype; semi-slaved AIs rather than independent Minds."
+    },
+    {
+        "id": "charitable-view",
+        "name": "Charitable View",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "Superlifter",
+        "class": "Cliff",
+        "notes": "Top sprint speed 221,000x lightspeed, faster than contemporary ROUs."
+    },
+    {
+        "id": "just-passing-through",
+        "name": "Just Passing Through",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "type": "Cruise Ship"
+    },
+    {
+        "id": "i-blame-my-mother",
+        "name": "I Blame My Mother",
+        "books": ["excession"],
+        "civilisation": "Culture"
+    },
+    {
+        "id": "i-blame-your-mother",
+        "name": "I Blame Your Mother",
+        "books": ["excession"],
+        "civilisation": "Culture"
+    },
+    {
+        "id": "full-refund",
+        "name": "Full Refund",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "status": ["Convertcraft"],
+        "type": "Main Battle Unit",
+        "class": "Empire",
+        "notes": "Formerly the Homomdan MBU 604; now Culture Convertcraft."
+    },
+    {
+        "id": "sleeper-service",
+        "name": "Sleeper Service",
+        "aka": ["Quietly Confident"],
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "status": ["Eccentric"],
+        "type": "GSV",
+        "class": "Plate",
+        "notes": "Stores biological people in stasis; secretly converted to be mostly engine, raising top speed from 104,000x to 233,500x lightspeed. Originally three Minds; two were removed when the remaining one became Eccentric."
+    },
+    {
+        "id": "no-fixed-abode",
+        "name": "No Fixed Abode",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "status": ["Sabbaticaler"],
+        "type": "GSV",
+        "class": "Ex-Equator"
+    },
+    {
+        "id": "highpoint",
+        "name": "Highpoint",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "status": ["Ulterior"],
+        "notes": "Possibly not a ship; described only as an 'Ulterior Entity'."
+    },
+    {
+        "id": "shoot-them-later",
+        "name": "Shoot Them Later",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "status": ["Ulterior", "Eccentric"],
+        "affiliation": "AhForgetIt Tendency"
+    },
+    {
+        "id": "appeal-to-reason",
+        "name": "Appeal To Reason",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "status": ["Ulterior"],
+        "affiliation": "Zetetic Elench",
+        "type": "Explorer Ship",
+        "notes": "Part of the Stargazer Clan."
+    },
+    {
+        "id": "break-even",
+        "name": "Break Even",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "status": ["Ulterior"],
+        "affiliation": "Zetetic Elench",
+        "type": "Explorer Ship"
+    },
+    {
+        "id": "long-view",
+        "name": "Long View",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "status": ["Ulterior"],
+        "affiliation": "Zetetic Elench",
+        "type": "Explorer Ship"
+    },
+    {
+        "id": "peace-makes-plenty",
+        "name": "Peace Makes Plenty",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "status": ["Ulterior"],
+        "affiliation": "Zetetic Elench",
+        "type": "Explorer Ship"
+    },
+    {
+        "id": "sober-counsel",
+        "name": "Sober Counsel",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "status": ["Ulterior"],
+        "affiliation": "Zetetic Elench",
+        "type": "Explorer Ship"
+    },
+    {
+        "id": "within-reason",
+        "name": "Within Reason",
+        "books": ["excession"],
+        "civilisation": "Culture",
+        "status": ["Ulterior"],
+        "affiliation": "Zetetic Elench",
+        "type": "Explorer Ship"
+    },
+    {
+        "id": "frightspear",
+        "name": "Frightspear",
+        "books": ["excession"],
+        "civilisation": "Affront"
+    },
+    {
+        "id": "furious-purpose",
+        "name": "Furious Purpose",
+        "books": ["excession"],
+        "civilisation": "Affront",
+        "type": "Light Cruiser",
+        "class": "Meteorite"
+    },
+    {
+        "id": "kiss-the-blade",
+        "name": "Kiss The Blade",
+        "books": ["excession"],
+        "civilisation": "Affront"
+    },
+    {
+        "id": "riptalon",
+        "name": "Riptalon",
+        "books": ["excession"],
+        "civilisation": "Affront"
+    },
+    {
+        "id": "sacslicer-ii",
+        "name": "SacSlicer II",
+        "books": ["excession"],
+        "civilisation": "Affront"
+    },
+    {
+        "id": "wingclipper",
+        "name": "Wingclipper",
+        "books": ["excession"],
+        "civilisation": "Affront"
+    },
+    {
+        "id": "xenoclast",
+        "name": "Xenoclast",
+        "books": ["excession"],
+        "civilisation": "Affront",
+        "type": "Battleship"
+    },
+    {
+        "id": "experiencing-a-significant-gravitas-shortfall",
+        "name": "Experiencing A Significant Gravitas Shortfall",
+        "books": ["look-to-windward", "matter"],
+        "civilisation": "Culture",
+        "type": "GSV",
+        "class": "Equator",
+        "notes": "Part of the 'Gravitas' running gag. A GSV in Look to Windward, a GCU in Matter."
+    },
+    {
+        "id": "lasting-damage",
+        "name": "Lasting Damage",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "type": "GSV"
+    },
+    {
+        "id": "lasting-damage-i",
+        "name": "Lasting Damage I",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "type": "GSV"
+    },
+    {
+        "id": "lasting-damage-ii",
+        "name": "Lasting Damage II",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "type": "GSV"
+    },
+    {
+        "id": "sanctioned-parts-list",
+        "name": "Sanctioned Parts List",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "type": "GSV"
+    },
+    {
+        "id": "nuisance-value",
+        "name": "Nuisance Value",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "type": "ROU",
+        "class": "Torturer"
+    },
+    {
+        "id": "resistance-is-character-forming",
+        "name": "Resistance Is Character-Forming",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "type": "ROU",
+        "designation": "VFP",
+        "demilitarised": true,
+        "class": "Gangster"
+    },
+    {
+        "id": "vulgarian",
+        "name": "Vulgarian",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "type": "Superlifter"
+    },
+    {
+        "id": "all-through-with-this-niceness-and-negotiation-stuff",
+        "name": "All Through With This Niceness And Negotiation Stuff",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "someone-else-s-problem",
+        "name": "Someone Else's Problem",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Possible nod to the SEP field from The Hitchhiker's Guide to the Galaxy. Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "lacking-that-small-match-temperament",
+        "name": "Lacking That Small Match Temperament",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "poke-it-with-a-stick",
+        "name": "Poke It With A Stick",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "i-said-i-ve-got-a-big-stick",
+        "name": "I Said, I've Got A Big Stick",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "type": "OU",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "hand-me-the-gun-and-ask-me-again",
+        "name": "Hand Me The Gun And Ask Me Again",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "but-who-s-counting",
+        "name": "But Who's Counting?",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Answered by Me, I'm Counting. Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "germane-riposte",
+        "name": "Germane Riposte",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "we-haven-t-met-but-you-re-a-great-fan-of-mine",
+        "name": "We Haven't Met But You're A Great Fan Of Mine",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "all-the-same-i-saw-it-first",
+        "name": "All The Same, I Saw It First",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "ravished-by-the-sheer-implausibility-of-that-last-statement",
+        "name": "Ravished By The Sheer Implausibility Of That Last Statement",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "zero-credibility",
+        "name": "Zero Credibility",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "charming-but-irrational",
+        "name": "Charming But Irrational",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "demented-but-determined",
+        "name": "Demented But Determined",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "you-may-not-be-the-coolest-person-here",
+        "name": "You May Not Be The Coolest Person Here",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "lucid-nonsense",
+        "name": "Lucid Nonsense",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "awkward-customer",
+        "name": "Awkward Customer",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "thorough-but-unreliable",
+        "name": "Thorough But... Unreliable",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "advanced-case-of-chronic-patheticism",
+        "name": "Advanced Case Of Chronic Patheticism",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "another-fine-product-from-the-nonsense-factory",
+        "name": "Another Fine Product From The Nonsense Factory",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "conventional-wisdom",
+        "name": "Conventional Wisdom",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "in-one-ear",
+        "name": "In One Ear",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "fine-till-you-came-along",
+        "name": "Fine Till You Came Along",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "i-blame-the-parents",
+        "name": "I Blame The Parents",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "inappropriate-response",
+        "name": "Inappropriate Response",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "a-momentary-lapse-of-sanity",
+        "name": "A Momentary Lapse Of Sanity",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "lapsed-pacifist",
+        "name": "Lapsed Pacifist",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "reformed-nice-guy",
+        "name": "Reformed Nice Guy",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "pride-comes-before-a-fall",
+        "name": "Pride Comes Before A Fall",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "injury-time",
+        "name": "Injury Time",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "now-look-what-you-ve-made-me-do",
+        "name": "Now Look What You've Made Me Do",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "kiss-this-then",
+        "name": "Kiss This Then",
+        "books": ["look-to-windward"],
+        "civilisation": "Culture",
+        "notes": "Named only in a humorous ship-name conversation in chapter 11."
+    },
+    {
+        "id": "winter-storm",
+        "name": "Winter Storm",
+        "books": ["look-to-windward"],
+        "civilisation": "Chelgrian",
+        "type": "Privateer"
+    },
+    {
+        "id": "piety",
+        "name": "Piety",
+        "books": ["look-to-windward"],
+        "civilisation": "Chelgrian",
+        "type": "Temple ship"
+    },
+    {
+        "id": "soulhaven",
+        "name": "Soulhaven",
+        "books": ["look-to-windward"],
+        "civilisation": "Chelgrian",
+        "type": "Temple ship"
+    },
+    {
+        "id": "seed-drill",
+        "name": "Seed Drill",
+        "books": ["matter"],
+        "civilisation": "Culture",
+        "type": "GSV",
+        "class": "Ocean"
+    },
+    {
+        "id": "don-t-try-this-at-home",
+        "name": "Don't Try This At Home",
+        "books": ["matter"],
+        "civilisation": "Culture",
+        "type": "MSV",
+        "class": "Steppe"
+    },
+    {
+        "id": "xenoglossicist",
+        "name": "Xenoglossicist",
+        "books": ["matter"],
+        "civilisation": "Culture",
+        "type": "LSV",
+        "class": "Air"
+    },
+    {
+        "id": "subtle-shift-in-emphasis",
+        "name": "Subtle Shift In Emphasis",
+        "books": ["matter"],
+        "civilisation": "Culture",
+        "type": "GCV",
+        "class": "Plains"
+    },
+    {
+        "id": "it-s-my-party-and-i-ll-sing-if-i-want-to",
+        "name": "It's My Party And I'll Sing If I Want To",
+        "books": ["matter"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "class": "Escarpment"
+    },
+    {
+        "id": "lightly-seared-on-the-reality-grill",
+        "name": "Lightly Seared On The Reality Grill",
+        "books": ["matter"],
+        "civilisation": "Culture",
+        "type": "GCU"
+    },
+    {
+        "id": "pure-big-mad-boat-man",
+        "name": "Pure Big Mad Boat Man",
+        "books": ["matter"],
+        "civilisation": "Culture",
+        "type": "GCU"
+    },
+    {
+        "id": "qualifier",
+        "name": "Qualifier",
+        "books": ["matter"],
+        "civilisation": "Culture",
+        "type": "MSV",
+        "class": "Trench"
+    },
+    {
+        "id": "transient-atmospheric-phenomenon",
+        "name": "Transient Atmospheric Phenomenon",
+        "books": ["matter"],
+        "civilisation": "Culture",
+        "type": "GCU"
+    },
+    {
+        "id": "you-naughty-monsters",
+        "name": "You Naughty Monsters",
+        "books": ["matter"],
+        "civilisation": "Culture",
+        "type": "GCU"
+    },
+    {
+        "id": "eight-rounds-rapid",
+        "name": "Eight Rounds Rapid",
+        "books": ["matter"],
+        "civilisation": "Culture",
+        "type": "GOU",
+        "designation": "FP",
+        "demilitarised": true,
+        "class": "Delinquent"
+    },
+    {
+        "id": "you-ll-clean-that-up-before-you-leave",
+        "name": "You'll Clean That Up Before You Leave",
+        "books": ["matter"],
+        "civilisation": "Culture",
+        "type": "ROU",
+        "designation": "VFP",
+        "demilitarised": true,
+        "class": "Gangster"
+    },
+    {
+        "id": "now-we-try-it-my-way",
+        "name": "Now We Try It My Way",
+        "books": ["matter"],
+        "civilisation": "Culture",
+        "class": "Erratic",
+        "notes": "Ancient ship, originally an Interstellar-class General Transport Craft (now obsolete)."
+    },
+    {
+        "id": "liveware-problem",
+        "name": "Liveware Problem",
+        "books": ["matter"],
+        "civilisation": "Culture",
+        "status": ["Ulterior"],
+        "type": "Superlifter",
+        "class": "Stream (modified Delta-class GCU)",
+        "notes": "Militarised during the Idiran War, then nominally absconded; probably a deniable Special Circumstances operative."
+    },
+    {
+        "id": "now-turning-to-reason-its-just-sweetness",
+        "name": "Now, Turning to Reason, & its Just Sweetness",
+        "books": ["matter"],
+        "civilisation": "Morthanveld",
+        "type": "Cat.3 SlimHull"
+    },
+    {
+        "id": "on-first-seeing-jhiriit",
+        "name": "On First Seeing Jhiriit",
+        "books": ["matter"],
+        "civilisation": "Morthanveld",
+        "type": "Cat.4 CleaveHull",
+        "notes": "Appears only in the book's appendix."
+    },
+    {
+        "id": "fasilyce-upon-waking",
+        "name": "Fasilyce, Upon Waking",
+        "books": ["matter"],
+        "civilisation": "Morthanveld",
+        "type": "Cat.5 SwellHull"
+    },
+    {
+        "id": "inspiral-coalescence-ringdown",
+        "name": "Inspiral, Coalescence, Ringdown",
+        "books": ["matter"],
+        "civilisation": "Morthanveld",
+        "type": "Great Ship",
+        "notes": "Comparable to a GSV; the name refers to stages of a black-hole merger."
+    },
+    {
+        "id": "hence-the-fortress",
+        "name": "Hence the Fortress",
+        "books": ["matter"],
+        "civilisation": "Nariscene",
+        "type": "Star Cruiser",
+        "class": "Comet"
+    },
+    {
+        "id": "the-hundredth-idiot",
+        "name": "The Hundredth Idiot",
+        "books": ["matter"],
+        "civilisation": "Nariscene",
+        "class": "White Dwarf",
+        "notes": "Name derived from a Nariscene proverb."
+    },
+    {
+        "id": "dressed-up-to-party",
+        "name": "Dressed Up To Party",
+        "books": ["surface-detail"],
+        "civilisation": "Culture",
+        "type": "GSV"
+    },
+    {
+        "id": "pelagian",
+        "name": "Pelagian",
+        "books": ["surface-detail"],
+        "civilisation": "Culture",
+        "type": "GSV",
+        "class": "Equator"
+    },
+    {
+        "id": "sense-amid-madness-wit-amidst-folly",
+        "name": "Sense Amid Madness, Wit Amidst Folly",
+        "books": ["surface-detail"],
+        "civilisation": "Culture",
+        "type": "GSV",
+        "class": "Plate"
+    },
+    {
+        "id": "total-internal-reflection",
+        "name": "Total Internal Reflection",
+        "books": ["surface-detail"],
+        "civilisation": "Culture",
+        "type": "GSV",
+        "notes": "One of the 'Forgotten' Systems Vehicles kept in secretive isolation to recreate the Culture if it is destroyed."
+    },
+    {
+        "id": "armchair-traveller",
+        "name": "Armchair Traveller",
+        "books": ["surface-detail"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "class": "Mountain"
+    },
+    {
+        "id": "bodhisattva",
+        "name": "Bodhisattva",
+        "books": ["surface-detail"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "class": "Escarpment",
+        "notes": "Quietus ship; 'OAQS' (On Active Quietudinal Service) was appended to its name while so employed."
+    },
+    {
+        "id": "falling-outside-the-normal-moral-constraints",
+        "name": "Falling Outside The Normal Moral Constraints",
+        "books": ["surface-detail"],
+        "civilisation": "Culture",
+        "type": "GOU",
+        "designation": "PS",
+        "class": "Abominator",
+        "notes": "Abominator class, publicly rated a Picket Ship; actually among the most powerful warships in the series."
+    },
+    {
+        "id": "no-one-knows-what-the-dead-think",
+        "name": "No One Knows What The Dead Think",
+        "books": ["surface-detail"],
+        "civilisation": "Culture",
+        "type": "GOU",
+        "designation": "FP",
+        "demilitarised": true,
+        "notes": "Formerly the GOU Obliterating Angel."
+    },
+    {
+        "id": "hylozoist",
+        "name": "Hylozoist",
+        "books": ["surface-detail"],
+        "civilisation": "Culture",
+        "type": "LOU",
+        "designation": "FP",
+        "demilitarised": true,
+        "class": "Killer",
+        "notes": "Class possibly downgraded from ROU."
+    },
+    {
+        "id": "the-usual-but-etymologically-unsatisfactory",
+        "name": "The Usual But Etymologically Unsatisfactory",
+        "books": ["surface-detail"],
+        "civilisation": "Culture",
+        "type": "ROU",
+        "designation": "FP",
+        "demilitarised": true,
+        "class": "Psychopath",
+        "notes": "Class possibly downgraded from VFP."
+    },
+    {
+        "id": "beastly-to-the-animals",
+        "name": "Beastly To The Animals",
+        "books": ["surface-detail"],
+        "civilisation": "Culture"
+    },
+    {
+        "id": "fixed-grin",
+        "name": "Fixed Grin",
+        "books": ["surface-detail"],
+        "civilisation": "Culture"
+    },
+    {
+        "id": "hidden-income",
+        "name": "Hidden Income",
+        "books": ["surface-detail"],
+        "civilisation": "Culture",
+        "notes": "Possibly a General Transport Craft."
+    },
+    {
+        "id": "scar-glamour",
+        "name": "Scar Glamour",
+        "books": ["surface-detail"],
+        "civilisation": "Culture"
+    },
+    {
+        "id": "labtebricolephile",
+        "name": "Labtebricolephile",
+        "books": ["surface-detail"],
+        "civilisation": "Culture",
+        "status": ["Eccentric"]
+    },
+    {
+        "id": "me-i-m-counting",
+        "name": "Me, I'm Counting",
+        "books": ["surface-detail"],
+        "civilisation": "Culture",
+        "status": ["Ulterior", "Eccentric"],
+        "type": "LOU",
+        "designation": "FP",
+        "demilitarised": true,
+        "class": "Hooligan",
+        "notes": "Another Culture ship is called But Who's Counting?."
+    },
+    {
+        "id": "messenger-of-truth",
+        "name": "Messenger Of Truth",
+        "books": ["surface-detail"],
+        "civilisation": "GFCF",
+        "type": "Contact Craft",
+        "class": "Succour"
+    },
+    {
+        "id": "fractious-person",
+        "name": "Fractious Person",
+        "books": ["surface-detail"],
+        "civilisation": "GFCF",
+        "type": "Minor Destructor Vessel"
+    },
+    {
+        "id": "rubric-of-ruin",
+        "name": "Rubric Of Ruin",
+        "books": ["surface-detail"],
+        "civilisation": "GFCF",
+        "type": "Minor Destructor Vessel"
+    },
+    {
+        "id": "abundance-of-onslaught",
+        "name": "Abundance Of Onslaught",
+        "books": ["surface-detail"],
+        "civilisation": "GFCF",
+        "class": "Deepest Regrets",
+        "notes": "Deepest Regrets class: capital ships and the pride of the GFCF fleet."
+    },
+    {
+        "id": "vision-of-hope-surpassed",
+        "name": "Vision Of Hope Surpassed",
+        "books": ["surface-detail"],
+        "civilisation": "GFCF",
+        "class": "Deepest Regrets",
+        "notes": "Deepest Regrets class: capital ships and the pride of the GFCF fleet."
+    },
+    {
+        "id": "joiler-veppers",
+        "name": "Joiler Veppers",
+        "books": ["surface-detail"],
+        "civilisation": "GFCF",
+        "type": "GOU",
+        "class": "Murderer (modified)",
+        "notes": "Provisional name. Upgraded Murderer-class GOU built by the GFCF as a bribe for Joiler Veppers."
+    },
+    {
+        "id": "ucalegon",
+        "name": "Ucalegon",
+        "books": ["surface-detail"],
+        "civilisation": "Jhlupian",
+        "type": "Heavy Cruiser"
+    },
+    {
+        "id": "8401-00-partial-photic-boundary",
+        "name": "8401.00 Partial Photic Boundary",
+        "books": ["surface-detail"],
+        "civilisation": "Nauptre Reliquaria",
+        "type": "Bismuth Category"
+    },
+    {
+        "id": "a-fine-disregard-for-awkward-facts",
+        "name": "A Fine Disregard For Awkward Facts",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "type": "GSV"
+    },
+    {
+        "id": "contents-may-differ",
+        "name": "Contents May Differ",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "type": "GSV",
+        "class": "Atmosphere"
+    },
+    {
+        "id": "empiricist",
+        "name": "Empiricist",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "type": "GSV",
+        "class": "System",
+        "notes": "Controlled by seven Minds. Population over 13 billion."
+    },
+    {
+        "id": "just-the-washing-instruction-chip-in-life-s-rich-tapestry",
+        "name": "Just The Washing Instruction Chip In Life's Rich Tapestry",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "type": "GSV"
+    },
+    {
+        "id": "kakistocrat",
+        "name": "Kakistocrat",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "type": "GSV",
+        "notes": "Home GSV of Mistake Not..."
+    },
+    {
+        "id": "teething-problems",
+        "name": "Teething Problems",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "type": "GSV"
+    },
+    {
+        "id": "unreliable-witness",
+        "name": "Unreliable Witness",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "type": "GSV"
+    },
+    {
+        "id": "passing-by-and-thought-i-d-drop-in",
+        "name": "Passing By And Thought I'd Drop In",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "type": "MSV",
+        "class": "Desert"
+    },
+    {
+        "id": "pressure-drop",
+        "name": "Pressure Drop",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "type": "MSV",
+        "class": "Shelf"
+    },
+    {
+        "id": "you-call-this-clean",
+        "name": "You Call This Clean?",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "type": "LSV",
+        "class": "Blue"
+    },
+    {
+        "id": "displacement-activity",
+        "name": "Displacement Activity",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "class": "River"
+    },
+    {
+        "id": "warm-considering",
+        "name": "Warm, Considering",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "type": "GCU",
+        "class": "Delta"
+    },
+    {
+        "id": "anything-legal-considered",
+        "name": "Anything Legal Considered",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "type": "LCU",
+        "class": "Ridge"
+    },
+    {
+        "id": "beats-working",
+        "name": "Beats Working",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "type": "LCU",
+        "class": "Scree",
+        "notes": "Smallest Contact Unit class: 80 m long, human crew of five."
+    },
+    {
+        "id": "headcrash",
+        "name": "Headcrash",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "type": "GOU",
+        "class": "Delinquent"
+    },
+    {
+        "id": "questionable-ethics",
+        "name": "Questionable Ethics",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "type": "GOU"
+    },
+    {
+        "id": "xenocrat",
+        "name": "Xenocrat",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "type": "GOU",
+        "class": "Delinquent"
+    },
+    {
+        "id": "caconym",
+        "name": "Caconym",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "type": "LOU",
+        "class": "Troublemaker",
+        "notes": "Troublemaker class: officially LOUs but 'nominatively camouflaged', outclassing earlier GOUs."
+    },
+    {
+        "id": "new-toy",
+        "name": "New Toy",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "type": "LOU"
+    },
+    {
+        "id": "rapid-random-response-unit",
+        "name": "Rapid Random Response Unit",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "type": "LOU",
+        "designation": "VFP",
+        "demilitarised": true,
+        "class": "Troublemaker"
+    },
+    {
+        "id": "learned-response",
+        "name": "Learned Response",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "type": "ROU"
+    },
+    {
+        "id": "outstanding-contribution-to-the-historical-process",
+        "name": "Outstanding Contribution To The Historical Process",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "type": "ROU",
+        "designation": "VFP",
+        "demilitarised": true,
+        "class": "Psychopath"
+    },
+    {
+        "id": "refreshingly-unconcerned-with-the-vulgar-exigencies-of-veracity",
+        "name": "Refreshingly Unconcerned With The Vulgar Exigencies Of Veracity",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "type": "ROU",
+        "designation": "FP",
+        "demilitarised": true,
+        "class": "Thug",
+        "notes": "Described both as a demilitarised ROU and as an FP; classification is inconsistent."
+    },
+    {
+        "id": "value-judgement",
+        "name": "Value Judgement",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "type": "ROU",
+        "designation": "FP",
+        "demilitarised": true,
+        "class": "Thug",
+        "notes": "Described both as a demilitarised ROU and as an FP; classification is inconsistent."
+    },
+    {
+        "id": "zoologist",
+        "name": "Zoologist",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "type": "Superlifter",
+        "class": "Boulder"
+    },
+    {
+        "id": "mistake-not",
+        "name": "Mistake Not…",
+        "aka": ["Mistake Not My Current State Of Joshing Gentle Peevishness For The Awesome And Terrible Majesty Of The Towering Seas Of Ire That Are Themselves The Mere Milquetoast Shallows Fringing My Vast Oceans Of Wrath"],
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "status": ["Eccentric"],
+        "type": "OU",
+        "designation": "OU/e",
+        "notes": "One-off design of indeterminate classification and secret capabilities; a highly capable warship. Self-identifies as Ue."
+    },
+    {
+        "id": "smile-tolerantly",
+        "name": "Smile Tolerantly",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Culture",
+        "status": ["Hybrid"],
+        "affiliation": "Zihdren-Remnanter",
+        "type": "GCU",
+        "parent": "unreliable-witness",
+        "notes": "Former ancient GCU that hybridised with Zihdren-Remnanter technology and claims 'enhanced loyalties'."
+    },
+    {
+        "id": "5-gelish-oplule",
+        "name": "5*Gelish-Oplule",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Gzilt",
+        "type": "IR-HAS cruiser"
+    },
+    {
+        "id": "7-uagren",
+        "name": "7*Uagren",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Gzilt",
+        "type": "IR-HVW battlecruiser"
+    },
+    {
+        "id": "8-churkun",
+        "name": "8*Churkun",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Gzilt",
+        "type": "IR-FWS battleship"
+    },
+    {
+        "id": "iberre",
+        "name": "Iberre",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Iwenick",
+        "type": "Space-Capable Inter-Element Transportation Component",
+        "notes": "Private yacht."
+    },
+    {
+        "id": "ch2oh-choh-4-cho",
+        "name": "CH2OH.(CHOH)4.CHO",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Iwenick",
+        "type": "Strategic Outreach Element",
+        "notes": "The name is the formula for galactose, a pun on galaxy."
+    },
+    {
+        "id": "abalule-sheliz",
+        "name": "Abalule-Sheliz",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Liseiden",
+        "type": "Collective Purposes Vessel"
+    },
+    {
+        "id": "gellemtyan-asool-anafawaya",
+        "name": "Gellemtyan-Asool-Anafawaya",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Liseiden",
+        "type": "Collective Purposes Vessel",
+        "class": "(First Class)",
+        "notes": "Flagship."
+    },
+    {
+        "id": "laskuil-hliz",
+        "name": "Laskuil-Hliz",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Liseiden",
+        "type": "Collective Purposes Vessel"
+    },
+    {
+        "id": "quiatrea-anang",
+        "name": "Quiatrea-Anang",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Liseiden",
+        "type": "Collective Purposes Vessel"
+    },
+    {
+        "id": "fulanya-guang",
+        "name": "Fulanya-Guang",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Liseiden"
+    },
+    {
+        "id": "melancholia-enshrines-all-triumph",
+        "name": "Melancholia Enshrines All Triumph",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Ronte",
+        "class": "Interstitial/Exploratory"
+    },
+    {
+        "id": "oceanic-dissonance",
+        "name": "Oceanic Dissonance",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Zihdren-Remnanter",
+        "type": "Adjunct Entity"
+    },
+    {
+        "id": "exaltation-parsimony-iii",
+        "name": "Exaltation-Parsimony III",
+        "books": ["the-hydrogen-sonata"],
+        "civilisation": "Zihdren-Remnanter",
+        "type": "Ceremonial Representative Carrying Ship"
+    }
+]
