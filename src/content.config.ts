@@ -28,4 +28,14 @@ const ships = defineCollection({
   }),
 });
 
-export const collections = { books, ships };
+const horses = defineCollection({
+  loader: file('src/data/horses.json'),
+  schema: z.object({
+    name: z.string(),
+    country: z.string(),
+    year: z.number().int().optional(),
+    description: z.string(),
+  }),
+});
+
+export const collections = { books, ships, horses };

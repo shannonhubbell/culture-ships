@@ -1,0 +1,1786 @@
+[
+    {
+        "id": "squirtle-squirt",
+        "name": "Squirtle Squirt",
+        "country": "United States",
+        "year": 1998,
+        "description": "2001 Breeders' Cup Sprint winner, American champion sprint horse"
+    },
+    {
+        "id": "potoooooooo",
+        "name": "Potoooooooo",
+        "country": "Great Britain",
+        "year": 1773,
+        "description": "18th-century thoroughbred racehorse who won over 30 races and defeated some of the greatest racehorses of the time."
+    },
+    {
+        "id": "zippy-chippy",
+        "name": "Zippy Chippy",
+        "country": "United States",
+        "year": 1991,
+        "description": "Infamous for racing 100 times and losing every single time"
+    },
+    {
+        "id": "stopchargingmaria",
+        "name": "Stopchargingmaria",
+        "country": "United States",
+        "year": 2011,
+        "description": "2015 Breeders' Cup Distaff winner"
+    },
+    {
+        "id": "nownownow",
+        "name": "Nownownow",
+        "country": "United States",
+        "year": 2005,
+        "description": "Winner of the inaugural Breeders' Cup Juvenile Turf in 2007"
+    },
+    {
+        "id": "filho-da-puta",
+        "name": "Filho da Puta",
+        "country": "Great Britain",
+        "year": 1812,
+        "description": "1815 St Leger Stakes winner. Later a leading sire in Britain and Ireland"
+    },
+    {
+        "id": "cwrw",
+        "name": "Cwrw",
+        "country": "Great Britain",
+        "year": 1809,
+        "description": "1812 2000 Guineas Stakes winner"
+    },
+    {
+        "id": "haru-urara",
+        "name": "Haru Urara",
+        "country": "Japan",
+        "year": 1996,
+        "description": "Became known throughout Japan \"the shining star of losers everywhere\" (負け組の星, makegumi no hoshi) as she never won a single race in her career.[4][5]"
+    },
+    {
+        "id": "rice-shower",
+        "name": "Rice Shower",
+        "country": "Japan",
+        "year": 1989,
+        "description": "Winner of the 1992 Kikka Sho and two-time Tennō Shō winner; euthanized after breaking his leg during the 1995 Takarazuka Kinen"
+    },
+    {
+        "id": "oguri-cap",
+        "name": "Oguri Cap",
+        "country": "Japan",
+        "year": 1985,
+        "description": "JRA Hall of Fame inductee; winner of many Grade 1 races and ushered in an era of heightened popularity of the sport during his racing career"
+    },
+    {
+        "id": "oken-bruce-lee",
+        "name": "Oken Bruce Lee",
+        "country": "Japan",
+        "year": 2005,
+        "description": "2008 Kikuka-shō winner"
+    },
+    {
+        "id": "gold-ship",
+        "name": "Gold Ship",
+        "country": "Japan",
+        "year": 2009,
+        "description": "Winner of 6 Grade I races in Japan, two of which were the Takarazuka Kinen (2013, 2014), sire of Meisho Tabaru; well known for his unpredictable temperament"
+    },
+    {
+        "id": "hokko-tarumae",
+        "name": "Hokko Tarumae",
+        "country": "Japan",
+        "year": 2009,
+        "description": "Winner of the 2014 JRA Award for Best Dirt Horse"
+    },
+    {
+        "id": "matikanefukukitaru",
+        "name": "Matikanefukukitaru",
+        "country": "Japan",
+        "year": 1994,
+        "description": "1997 Kikuka Sho winner"
+    },
+    {
+        "id": "matikanetannhauser",
+        "name": "Matikanetannhauser",
+        "country": "Japan",
+        "year": 1989,
+        "description": "1993 Meguro Kinen winner"
+    },
+    {
+        "id": "mayano-top-gun",
+        "name": "Mayano Top Gun",
+        "country": "Japan",
+        "year": 1992,
+        "description": "1995 Japanese Horse of the Year, winner of the Arima Kinen, Kikuka Sho, Takarazuka Kinen, and Tenno Sho (Spring)"
+    },
+    {
+        "id": "sakura-bakushin-o",
+        "name": "Sakura Bakushin O",
+        "country": "Japan",
+        "year": 1989,
+        "description": "Winner of 1993 and 1994 Sprinters Stakes"
+    },
+    {
+        "id": "sakura-chiyono-o",
+        "name": "Sakura Chiyono O",
+        "country": "Japan",
+        "year": 1985,
+        "description": "Winner of the 1988 Tokyo Yūshun"
+    },
+    {
+        "id": "t-m-opera-o",
+        "name": "T. M. Opera O",
+        "country": "Japan",
+        "year": 1996,
+        "description": "Became the Japanese Horse of the Year for the 2000 season after he went undefeated in all 8 races that he participated in, becoming the highest earning racehorse at the time in the process."
+    },
+    {
+        "id": "t-o-elvis",
+        "name": "T O Elvis",
+        "country": "United States",
+        "year": 2022,
+        "description": "2026 Churchill Downs Stakes and Breeders' Cup Sprint winner"
+    },
+    {
+        "id": "tanino-gimlet",
+        "name": "Tanino Gimlet",
+        "country": "Japan",
+        "year": 1999,
+        "description": "2002 winner of the Japanese Derby; sire of Vodka"
+    },
+    {
+        "id": "tosen-jordan",
+        "name": "Tosen Jordan",
+        "country": "Japan",
+        "year": 2006,
+        "description": "2011 Autumn Tennō Shō winner"
+    },
+    {
+        "id": "daitaku-helios",
+        "name": "Daitaku Helios",
+        "country": "Japan",
+        "year": 1987,
+        "description": "Winner of the 1991 and 1992 Mile Championship"
+    },
+    {
+        "id": "daiwa-scarlet",
+        "name": "Daiwa Scarlet",
+        "country": "Japan",
+        "year": 2004,
+        "description": "Winner of the Oka Sho, Shuka Sho, and Queen Elizabeth II Cup (Japan), first filly in 37 years to win the Arima Kinen, never placed lower than second in all of her races, and half-sister to Daiwa Major"
+    },
+    {
+        "id": "dantsu-flame",
+        "name": "Dantsu Flame",
+        "country": "Japan",
+        "year": 1998,
+        "description": "2002 Takarazuka Kinen winner"
+    },
+    {
+        "id": "meisho-doto",
+        "name": "Meisho Doto",
+        "country": "Ireland",
+        "year": 1996,
+        "description": "Came second to his rival T. M. Opera O in five consecutive G1 races before defeating him in the 2001 Takarazuka Kinen"
+    },
+    {
+        "id": "mejiro-mcqueen",
+        "name": "Mejiro McQueen",
+        "country": "Japan",
+        "year": 1987,
+        "description": "Two-time winner of the Tenno Sho (spring), among other Grade 1 victories"
+    },
+    {
+        "id": "hishi-akebono",
+        "name": "Hishi Akebono",
+        "country": "United States",
+        "year": 1992,
+        "description": "1995 Sprinters Stakes winner, Japanese best sprinter or miler for 1995"
+    },
+    {
+        "id": "narita-brian",
+        "name": "Narita Brian",
+        "country": "Japan",
+        "year": 1991,
+        "description": "1994 Japanese Triple Crown winner"
+    },
+    {
+        "id": "pyrrhus-the-first",
+        "name": "Pyrrhus The First",
+        "country": "Great Britain",
+        "year": 1843,
+        "description": "1846 Epsom Derby winner and notable sire"
+    },
+    {
+        "id": "thorpedo-anna",
+        "name": "Thorpedo Anna",
+        "country": "United States",
+        "year": 2021,
+        "description": "5-time Grade I stakes winner, second 3-year-old filly to ever be named American Horse of the Year"
+    },
+    {
+        "id": "winning-ticket",
+        "name": "Winning Ticket",
+        "country": "Japan",
+        "year": 1990,
+        "description": "1993 Tokyo Yūshun winner"
+    },
+    {
+        "id": "mine-that-bird",
+        "name": "Mine That Bird",
+        "country": "United States",
+        "year": 2006,
+        "description": "2009 Kentucky Derby winner"
+    },
+    {
+        "id": "funny-cide",
+        "name": "Funny Cide",
+        "country": "United States",
+        "year": 2000,
+        "description": "First gelding since Clyde Van Dusen to win the Kentucky Derby"
+    },
+    {
+        "id": "smarty-jones",
+        "name": "Smarty Jones",
+        "country": "United States",
+        "year": 2001,
+        "description": "First unbeaten Kentucky Derby winner since Seattle Slew in 1977"
+    },
+    {
+        "id": "alphabet-soup",
+        "name": "Alphabet Soup",
+        "country": "United States",
+        "year": 1991,
+        "description": "1996 Breeders' Cup Classic winner"
+    },
+    {
+        "id": "barack-obama",
+        "name": "Barack Obama",
+        "country": "New Zealand",
+        "year": 1998,
+        "description": "Named after Barack Obama the 44th President of the United States, a New Zealand horse that competed in international endurance events."
+    },
+    {
+        "id": "always-dreaming",
+        "name": "Always Dreaming",
+        "country": "United States",
+        "year": 2014,
+        "description": "2017 Kentucky Derby winner"
+    },
+    {
+        "id": "mister-baileys",
+        "name": "Mister Baileys",
+        "country": "Great Britain",
+        "year": 1991,
+        "description": "1994 2000 Guineas Stakes winner"
+    },
+    {
+        "id": "hurricane-fly",
+        "name": "Hurricane Fly",
+        "country": "Ireland",
+        "year": 2004,
+        "description": "Irish hurdler, winner of a record 22 Grade I races"
+    },
+    {
+        "id": "jim-and-tonic",
+        "name": "Jim and Tonic",
+        "country": "France",
+        "year": 1994,
+        "description": "Most successful French racehorse by prize earnings. Winner of the Hong Kong Cup, Hong Kong Mile, Queen Elizabeth II Cup, and Dubai Turf"
+    },
+    {
+        "id": "cockfighter",
+        "name": "Cockfighter",
+        "country": "Great Britain",
+        "year": 1796,
+        "description": "1799 St Leger Stakes winner"
+    },
+    {
+        "id": "cockney-rebel",
+        "name": "Cockney Rebel",
+        "country": "Ireland",
+        "year": 2004,
+        "description": "2007 2000 Guineas Stakes and Irish 2,000 Guineas winner"
+    },
+    {
+        "id": "dutch-oven",
+        "name": "Dutch Oven",
+        "country": "Great Britain",
+        "year": 1879,
+        "description": "1882 Yorkshire Oaks and St Leger Stakes winner"
+    },
+    {
+        "id": "seize-the-grey",
+        "name": "Seize the Grey",
+        "country": "United States",
+        "year": 2021,
+        "description": "2024 Preakness Stakes winner"
+    },
+    {
+        "id": "chief-bearhart",
+        "name": "Chief Bearhart",
+        "country": "Canada",
+        "year": 1993,
+        "description": "Canadian horse that won the 1996 Breeders' Stakes and the 1997 Breeders' Cup Turf. Canadian horse of the year in 1997 and 1998, and American champion male turf horse in 1997"
+    },
+    {
+        "id": "steinlen",
+        "name": "Steinlen",
+        "country": "Great Britain",
+        "year": 1983,
+        "description": "British-bred horse that won the Breeders' Cup Mile in 1989, and was American champion male turf horse"
+    },
+    {
+        "id": "hurryoff",
+        "name": "Hurryoff",
+        "country": "United States",
+        "year": 1930,
+        "description": "1933 Belmont Stakes winner"
+    },
+    {
+        "id": "skewball",
+        "name": "Skewball",
+        "country": "Great Britain",
+        "description": "Immortalized in 18th century poetry as a sku-ball winning against a Thoroughbred"
+    },
+    {
+        "id": "mr-jinks",
+        "name": "Mr Jinks",
+        "country": "Great Britain",
+        "year": 1926,
+        "description": "1929 2000 Guineas Stakes and St James's Palace Stakes winner"
+    },
+    {
+        "id": "colt-by-fidget",
+        "name": "Colt by Fidget",
+        "country": "Great Britain",
+        "year": 1794,
+        "description": "1797 Epsom Derby winner. Unnamed horse referred to only as being sired by Fidget"
+    },
+    {
+        "id": "lap-dog",
+        "name": "Lap-dog",
+        "country": "Great Britain",
+        "year": 1823,
+        "description": "1826 Epsom Derby winner"
+    },
+    {
+        "id": "salmon-trout",
+        "name": "Salmon-Trout",
+        "country": "Great Britain",
+        "year": 1921,
+        "description": "1924 St Leger Stakes winner"
+    },
+    {
+        "id": "snurge",
+        "name": "Snurge",
+        "country": "Ireland",
+        "year": 1987,
+        "description": "1990 St Leger Stakes and 1992 Canadian International Stakes winner"
+    },
+    {
+        "id": "ninety-three",
+        "name": "Ninety-three",
+        "country": "Great Britain",
+        "year": 1790,
+        "description": "1793 St Leger Stakes winner"
+    },
+    {
+        "id": "pop-rock",
+        "name": "Pop Rock",
+        "country": "Japan",
+        "year": 2001,
+        "description": "2006 & 2007 Meguro Kinen winner, runner-up in several Japanese and Australian grade I races."
+    },
+    {
+        "id": "popcorn-deelites",
+        "name": "Popcorn Deelites",
+        "country": "United States",
+        "year": 1998,
+        "description": "The main horse who played Seabiscuit in the Oscar Nominated film Seabiscuit"
+    },
+    {
+        "id": "pleasant-colony",
+        "name": "Pleasant Colony",
+        "country": "United States",
+        "year": 1978,
+        "description": "1981 Kentucky Derby and Preakness Stakes winner"
+    },
+    {
+        "id": "pleasantly-perfect",
+        "name": "Pleasantly Perfect",
+        "country": "United States",
+        "year": 1998,
+        "description": "2003 Breeders' Cup Classic winner"
+    },
+    {
+        "id": "stephanie-s-kitten",
+        "name": "Stephanie's Kitten",
+        "country": "United States",
+        "year": 2009,
+        "description": "Winner of the Breeders' Cup Juvenile Fillies Turf in 2011 and the Breeders' Cup Filly & Mare Turf in 2012"
+    },
+    {
+        "id": "bobby-s-kitten",
+        "name": "Bobby's Kitten",
+        "country": "United States",
+        "year": 2011,
+        "description": "2014 Breeders' Cup Turf Sprint winner"
+    },
+    {
+        "id": "stevie-wonderboy",
+        "name": "Stevie Wonderboy",
+        "country": "United States",
+        "year": 2003,
+        "description": "2005 Breeders' Cup Juvenile winner"
+    },
+    {
+        "id": "surefoot",
+        "name": "Surefoot",
+        "country": "Great Britain",
+        "year": 1887,
+        "description": "1890 2000 Guineas Stakes and 1891 Eclipse Stakes winner"
+    },
+    {
+        "id": "sweep-tosho",
+        "name": "Sweep Tosho",
+        "country": "Japan",
+        "year": 2001,
+        "description": "Winner of the 2004 Shūka Shō, 2005 Takarazuka Kinen, and 2005 Queen Elizabeth II Cup"
+    },
+    {
+        "id": "seeking-the-pearl",
+        "name": "Seeking the Pearl",
+        "country": "United States",
+        "year": 1994,
+        "description": "American-bred Japanese-trained horse that won the NHK Mile Cup in 1997 and the Prix Maurice de Gheest in 1998"
+    },
+    {
+        "id": "shenanigans",
+        "name": "Shenanigans",
+        "country": "United States",
+        "year": 1963,
+        "description": "Leading broodmare, dam of Ruffian"
+    },
+    {
+        "id": "she-be-wild",
+        "name": "She Be Wild",
+        "country": "United States",
+        "year": 2007,
+        "description": "2009 Breeders' Cup Juvenile Fillies winner"
+    },
+    {
+        "id": "silky-sullivan",
+        "name": "Silky Sullivan",
+        "country": "United States",
+        "year": 1955,
+        "description": "An American racehorse best known for his come-from-behind racing style."
+    },
+    {
+        "id": "sir-peter-teazle",
+        "name": "Sir Peter Teazle",
+        "country": "Great Britain",
+        "year": 1784,
+        "description": "1787 Epsom Derby winner"
+    },
+    {
+        "id": "sir-tatton-sykes",
+        "name": "Sir Tatton Sykes",
+        "country": "Great Britain",
+        "year": 1843,
+        "description": "1846 2000 Guineas Stakes and St. Leger Stakes winner"
+    },
+    {
+        "id": "slip-anchor",
+        "name": "Slip Anchor",
+        "country": "Great Britain",
+        "year": 1982,
+        "description": "1985 Epsom Derby winner"
+    },
+    {
+        "id": "sly-fox",
+        "name": "Sly Fox",
+        "country": "United States",
+        "year": 1895,
+        "description": "1898 Preakness Stakes winner"
+    },
+    {
+        "id": "skywalker",
+        "name": "Skywalker",
+        "country": "United States",
+        "year": 1982,
+        "description": "1986 Breeders' Cup Classic winner"
+    },
+    {
+        "id": "success-express",
+        "name": "Success Express",
+        "country": "United States",
+        "year": 1985,
+        "description": "1987 Breeders' Cup Juvenile winner"
+    },
+    {
+        "id": "pixie-knight",
+        "name": "Pixie Knight",
+        "country": "Japan",
+        "year": 2018,
+        "description": "2021 Sprinters Stakes winner"
+    },
+    {
+        "id": "phone-chatter",
+        "name": "Phone Chatter",
+        "country": "United States",
+        "year": 1991,
+        "description": "1993 Breeders' Cup Juvenile Fillies winner"
+    },
+    {
+        "id": "pay-the-butler",
+        "name": "Pay the Butler",
+        "country": "United States",
+        "year": 1984,
+        "description": "American-bred horse, winner of the Japan Cup in 1988"
+    },
+    {
+        "id": "pass-catcher",
+        "name": "Pass Catcher",
+        "country": "United States",
+        "year": 1968,
+        "description": "1971 Belmont Stakes winner"
+    },
+    {
+        "id": "pasteurized",
+        "name": "Pasteurized",
+        "country": "United States",
+        "year": 1935,
+        "description": "1938 Belmont Stakes winner"
+    },
+    {
+        "id": "pastille",
+        "name": "Pastille",
+        "country": "Great Britain",
+        "year": 1819,
+        "description": "1822 2000 Guineas Stakes and Epsom Oaks winner"
+    },
+    {
+        "id": "pounced",
+        "name": "Pounced",
+        "country": "United States",
+        "year": 2007,
+        "description": "2009 Breeders' Cup Juvenile Turf winner"
+    },
+    {
+        "id": "pour-moi",
+        "name": "Pour Moi",
+        "country": "Ireland",
+        "year": 2008,
+        "description": "Irish-bred French-trained horse that won the Epsom Derby win 2011"
+    },
+    {
+        "id": "plenipotentiary",
+        "name": "Plenipotentiary",
+        "country": "Great Britain",
+        "year": 1831,
+        "description": "1834 Epsom Derby and St James's Palace Stakes winner"
+    },
+    {
+        "id": "overdose",
+        "name": "Overdose",
+        "country": "Great Britain",
+        "year": 2005,
+        "description": "Champion Hungarian sprinter and winner of 14 straight races."
+    },
+    {
+        "id": "outstrip",
+        "name": "Outstrip",
+        "country": "Great Britain",
+        "year": 2011,
+        "description": "British horse that won the 2013 Breeders' Cup Juvenile Turf"
+    },
+    {
+        "id": "ouija-board",
+        "name": "Ouija Board",
+        "country": "Great Britain",
+        "year": 2001,
+        "description": "British horse that won multiple Group One races, including the 2004 Epsom Oaks and Irish Oaks, and 2004 & 2006 Breeders' Cup Filly & Mare Turf. European Horse of the Year in 2004 and 2006"
+    },
+    {
+        "id": "nitrogen",
+        "name": "Nitrogen",
+        "country": "United States",
+        "year": 2022,
+        "description": "Multiple grade-I stakes winner, including 2025 Alabama Stakes and 2026 Breeders' Cup Distaff"
+    },
+    {
+        "id": "night-of-thunder",
+        "name": "Night of Thunder",
+        "country": "Ireland",
+        "year": 2011,
+        "description": "2014 2000 Guineas Stakes winner"
+    },
+    {
+        "id": "niksar",
+        "name": "Niksar",
+        "country": "France",
+        "year": 1962,
+        "description": "1965 2000 Guineas Stakes winner"
+    },
+    {
+        "id": "never-say-die",
+        "name": "Never Say Die",
+        "country": "United States",
+        "year": 1951,
+        "description": "1954 Epsom Derby and St Leger Stakes winner. Leading sire in Britain and Ireland in 1962"
+    },
+    {
+        "id": "nebbiolo",
+        "name": "Nebbiolo",
+        "country": "Ireland",
+        "year": 1974,
+        "description": "1977 2000 Guineas Stakes winner"
+    },
+    {
+        "id": "needles",
+        "name": "Needles",
+        "country": "United States",
+        "year": 1953,
+        "description": "The first Florida-bred horse to win the Kentucky Derby (1956), also won the Belmont Stakes"
+    },
+    {
+        "id": "mucho-macho-man",
+        "name": "Mucho Macho Man",
+        "country": "United States",
+        "year": 2008,
+        "description": "2013 Awesome Again Stakes and Breeders' Cup Classic winner"
+    },
+    {
+        "id": "morvich",
+        "name": "Morvich",
+        "country": "United States",
+        "year": 1919,
+        "description": "1922 Kentucky Derby winner"
+    },
+    {
+        "id": "mizdirection",
+        "name": "Mizdirection",
+        "country": "United States",
+        "year": 2008,
+        "description": "Winner of the Breeders' Cup Turf Sprint in 2012 and 2013"
+    },
+    {
+        "id": "mid-day-sun",
+        "name": "Mid-day Sun",
+        "country": "Great Britain",
+        "year": 1934,
+        "description": "1937 Epsom Derby winner"
+    },
+    {
+        "id": "mr-c-b",
+        "name": "Mr. C. B.",
+        "country": "Japan",
+        "year": 1980,
+        "description": "Japanese Triple Crown winner and 1983 Japanese Horse of the Year; inducted into the Japan Racing Association Hall of Fame in 1986"
+    },
+    {
+        "id": "mad-play",
+        "name": "Mad Play",
+        "country": "United States",
+        "year": 1921,
+        "description": "1924 Belmont Stakes winner"
+    },
+    {
+        "id": "magician",
+        "name": "Magician",
+        "country": "Ireland",
+        "year": 2010,
+        "description": "Irish-bred horse that won the Irish 2,000 Guineas and the Breeders' Cup Turf in 2013. Cartier Champion Three-year-old Colt for 2013"
+    },
+    {
+        "id": "man-o-war",
+        "name": "Man o' War",
+        "country": "United States",
+        "year": 1917,
+        "description": "Often considered America's greatest racehorse; won 20 of 21 career starts"
+    },
+    {
+        "id": "lookin-at-lucky",
+        "name": "Lookin At Lucky",
+        "country": "United States",
+        "year": 2007,
+        "description": "Winner of 2010 Preakness Stakes, sired Accelerate and Kentucky Derby winner Country House"
+    },
+    {
+        "id": "lonesome-glory",
+        "name": "Lonesome Glory",
+        "country": "United States",
+        "year": 1988,
+        "description": "Only five-time winner of American champion steeplechaser"
+    },
+    {
+        "id": "light-cavalry",
+        "name": "Light Cavalry",
+        "country": "Great Britain",
+        "year": 1977,
+        "description": "1980 St Leger Stakes winner"
+    },
+    {
+        "id": "lieut-gibson",
+        "name": "Lieut. Gibson",
+        "country": "United States",
+        "year": 1897,
+        "description": "1900 Kentucky Derby winner"
+    },
+    {
+        "id": "lil-e-tee",
+        "name": "Lil E. Tee",
+        "country": "United States",
+        "year": 1989,
+        "description": "1992 Kentucky Derby winner"
+    },
+    {
+        "id": "lemon-drop-kid",
+        "name": "Lemon Drop Kid",
+        "country": "United States",
+        "year": 1996,
+        "description": "1999 Belmont Stakes winner"
+    },
+    {
+        "id": "lei-papale",
+        "name": "Lei Papale",
+        "country": "Japan",
+        "year": 2017,
+        "description": "2021 Ōsaka Hai winner"
+    },
+    {
+        "id": "king-kamehameha",
+        "name": "King Kamehameha",
+        "country": "Japan",
+        "year": 2001,
+        "description": "Successful race horse and sire in Japan."
+    },
+    {
+        "id": "kissin-george",
+        "name": "Kissin George",
+        "country": "United States",
+        "year": 1963,
+        "description": "One of America's premier sprinting Thoroughbred racehorses"
+    },
+    {
+        "id": "kip-deville",
+        "name": "Kip Deville",
+        "country": "United States",
+        "year": 2003,
+        "description": "2007 Breeders' Cup Mile winner. Oklahoma-bred horse of the year in 2007 and 2008"
+    },
+    {
+        "id": "kettledrum",
+        "name": "Kettledrum",
+        "country": "Great Britain",
+        "year": 1858,
+        "description": "1861 Epsom Derby winner"
+    },
+    {
+        "id": "just-f-y-i",
+        "name": "Just F Y I",
+        "country": "United States",
+        "year": 2021,
+        "description": "2023 Breeders' Cup Juvenile Fillies winner"
+    },
+    {
+        "id": "just-a-way",
+        "name": "Just A Way",
+        "country": "Japan",
+        "year": 2009,
+        "description": "Won the Dubai Duty Free in 2014 at a record time still undefeated as of 2023, becoming the best rated horse that year as a result."
+    },
+    {
+        "id": "juryoku-pierrot",
+        "name": "Juryoku Pierrot",
+        "country": "Japan",
+        "year": 2023,
+        "description": "2026 Yushun Himba winner"
+    },
+    {
+        "id": "jungle-pocket",
+        "name": "Jungle Pocket",
+        "country": "Japan",
+        "year": 1998,
+        "description": "2001 winner of the Japanese Derby and Japan Cup, sire of Tosen Jordan"
+    },
+    {
+        "id": "julio-mariner",
+        "name": "Julio Mariner",
+        "country": "Great Britain",
+        "year": 1975,
+        "description": "1978 St Leger Stakes winner"
+    },
+    {
+        "id": "judy-the-beauty",
+        "name": "Judy the Beauty",
+        "country": "Canada",
+        "year": 2009,
+        "description": "2014 Breeders' Cup Filly & Mare Sprint winner"
+    },
+    {
+        "id": "joe-daniels",
+        "name": "Joe Daniels",
+        "country": "United States",
+        "year": 1869,
+        "description": "1872 Belmont Stakes winner"
+    },
+    {
+        "id": "jaywalk",
+        "name": "Jaywalk",
+        "country": "United States",
+        "year": 2016,
+        "description": "2018 Breeders' Cup Juvenile Fillies winner"
+    },
+    {
+        "id": "jaipur",
+        "name": "Jaipur",
+        "country": "United States",
+        "year": 1959,
+        "description": "1962 Belmont Stakes winner and American champion 3-year-old colt"
+    },
+    {
+        "id": "jantar-mantar",
+        "name": "Jantar Mantar",
+        "country": "Japan",
+        "year": 2021,
+        "description": "Winner of the 2023 Asahi Hai Futurity Stakes, the 2024 NHK Mile Cup, and the 2025 Yasuda Kinen and Mile Championship; current record-holder for the Mile Championship"
+    },
+    {
+        "id": "is-it-true",
+        "name": "Is It True",
+        "country": "United States",
+        "year": 1986,
+        "description": "1988 Breeders' Cup Juvenile winner"
+    },
+    {
+        "id": "inside-information",
+        "name": "Inside Information",
+        "country": "United States",
+        "year": 1991,
+        "description": "1995 Breeders' Cup Distaff winner and American champion older mare"
+    },
+    {
+        "id": "informed-decision",
+        "name": "Informed Decision",
+        "country": "United States",
+        "year": 2005,
+        "description": "2009 Breeders' Cup Filly & Mare Sprint and American champion female sprint horse"
+    },
+    {
+        "id": "idiomatic",
+        "name": "Idiomatic",
+        "country": "United States",
+        "year": 2019,
+        "description": "Multiple grade-1 winner, including 2023 Breeders' Cup Distaff"
+    },
+    {
+        "id": "ice-water",
+        "name": "Ice Water",
+        "country": "Canada",
+        "year": 1963,
+        "description": "Multiple-race winning filly in Canadian graded stakes races"
+    },
+    {
+        "id": "icecapade",
+        "name": "Icecapade",
+        "country": "United States",
+        "year": 1969,
+        "description": "American sprinter, better known as a successful sire"
+    },
+    {
+        "id": "i-ll-have-another",
+        "name": "I'll Have Another",
+        "country": "United States",
+        "year": 2009,
+        "description": "Winner of the 2012 Kentucky Derby and Preakness Stakes"
+    },
+    {
+        "id": "hot-rod-charlie",
+        "name": "Hot Rod Charlie",
+        "country": "United States",
+        "year": 2018,
+        "description": "2021 Pennsylvania Derby winner"
+    },
+    {
+        "id": "horlicks",
+        "name": "Horlicks",
+        "country": "New Zealand",
+        "year": 1983,
+        "description": "New Zealand Racing Hall of Fame inductee; first filly to win the Japan Cup, as well as the first horse from the Southern Hemisphere to win the race[6]"
+    },
+    {
+        "id": "hoop-jr",
+        "name": "Hoop Jr.",
+        "country": "United States",
+        "year": 1942,
+        "description": "1945 Kentucky Derby winner"
+    },
+    {
+        "id": "hollywood-wildcat",
+        "name": "Hollywood Wildcat",
+        "country": "United States",
+        "year": 1990,
+        "description": "1993 Breeders' Cup Distaff winner and American champion 3-year-old filly"
+    },
+    {
+        "id": "hindoo",
+        "name": "Hindoo",
+        "country": "United States",
+        "year": 1878,
+        "description": "1881 Kentucky Derby winner and successful sire"
+    },
+    {
+        "id": "hollandoise",
+        "name": "Hollandoise",
+        "country": "Great Britain",
+        "year": 1775,
+        "description": "1778 St Leger Stakes winner"
+    },
+    {
+        "id": "hard-ridden",
+        "name": "Hard Ridden",
+        "country": "Ireland",
+        "year": 1955,
+        "description": "Winner of the Irish 2000 Guineas and Epsom Derby in 1958"
+    },
+    {
+        "id": "henrythenavigator",
+        "name": "Henrythenavigator",
+        "country": "United States",
+        "year": 2005,
+        "description": "2008 2000 Guineas Stakes, Irish 2,000 Guineas, St James's Palace Stakes, and Sussex Stakes winner"
+    },
+    {
+        "id": "hephestion",
+        "name": "Hephestion",
+        "country": "Great Britain",
+        "year": 1807,
+        "description": "1810 2000 Guineas Stakes winner"
+    },
+    {
+        "id": "herringbone",
+        "name": "Herringbone",
+        "country": "Great Britain",
+        "year": 1940,
+        "description": "1943 1000 Guineas Stakes and St Leger Stakes winner"
+    },
+    {
+        "id": "happy-knight",
+        "name": "Happy Knight",
+        "country": "Great Britain",
+        "year": 1943,
+        "description": "1946 2000 Guineas Stakes winner"
+    },
+    {
+        "id": "hannibal",
+        "name": "Hannibal",
+        "country": "Great Britain",
+        "year": 1801,
+        "description": "1804 Epsom Derby winner"
+    },
+    {
+        "id": "hambletonian-10",
+        "name": "Hambletonian 10",
+        "country": "United States",
+        "year": 1849,
+        "description": "The \"father of American trotting\""
+    },
+    {
+        "id": "halfbridled",
+        "name": "Halfbridled",
+        "country": "United States",
+        "year": 2001,
+        "description": "2003 Breeders' Cup Juvenile Fillies winner"
+    },
+    {
+        "id": "hail-to-all",
+        "name": "Hail To All",
+        "country": "United States",
+        "year": 1962,
+        "description": "1965 Belmont Stakes winner"
+    },
+    {
+        "id": "gunrock",
+        "name": "Gunrock",
+        "country": "United States",
+        "year": 1914,
+        "description": "A Thoroughbred stallion who became the mascot of the UC Davis Aggies sports team"
+    },
+    {
+        "id": "grey-momus",
+        "name": "Grey Momus",
+        "country": "Great Britain",
+        "year": 1835,
+        "description": "1838 2000 Guineas Stakes and Ascot Gold Cup winner"
+    },
+    {
+        "id": "grey-lag",
+        "name": "Grey Lag",
+        "country": "United States",
+        "year": 1918,
+        "description": "1921 Belmont Stakes winner, ranked a Top 100 American racehorse of the 21st Century"
+    },
+    {
+        "id": "greek-money",
+        "name": "Greek Money",
+        "country": "United States",
+        "year": 1959,
+        "description": "1962 Preakness Stakes winner"
+    },
+    {
+        "id": "groupie-doll",
+        "name": "Groupie Doll",
+        "country": "United States",
+        "year": 2008,
+        "description": "Breeders' Cup Filly & Mare Sprint winner in 2012 and 2013. American champion female sprint horse in 2012 and 2013"
+    },
+    {
+        "id": "great-communicator",
+        "name": "Great Communicator",
+        "country": "United States",
+        "year": 1983,
+        "description": "1988 Breeders' Cup Turf winner"
+    },
+    {
+        "id": "go-for-gin",
+        "name": "Go for Gin",
+        "country": "United States",
+        "year": 1991,
+        "description": "1994 Kentucky Derby winner"
+    },
+    {
+        "id": "go-man-go",
+        "name": "Go Man Go",
+        "country": "United States",
+        "year": 1953,
+        "description": "Champion running Quarter Horse"
+    },
+    {
+        "id": "goodnight-olive",
+        "name": "Goodnight Olive",
+        "country": "United States",
+        "year": 2018,
+        "description": "Winner of the Breeders' Cup Filly & Mare Sprint in 2022 and 2023. American champion female sprint horse in 2022 and 2023"
+    },
+    {
+        "id": "golden-miller",
+        "name": "Golden Miller",
+        "country": "Ireland",
+        "year": 1927,
+        "description": "Record five-time winner of the Cheltenham Gold Cup; only horse to win the Cheltenham Gold Cup and Grand National in the same year"
+    },
+    {
+        "id": "gilded-time",
+        "name": "Gilded Time",
+        "country": "United States",
+        "year": 1990,
+        "description": "1992 Breeders' Cup Juvenile winner"
+    },
+    {
+        "id": "ginger-punch",
+        "name": "Ginger Punch",
+        "country": "United States",
+        "year": 2003,
+        "description": "2007 Breeders' Cup Distaff winner and American champion older mare, successful broodmare in Japan after racing"
+    },
+    {
+        "id": "giacomo",
+        "name": "Giacomo",
+        "country": "United States",
+        "year": 2002,
+        "description": "2005 Kentucky Derby winner"
+    },
+    {
+        "id": "gato-del-sol",
+        "name": "Gato Del Sol",
+        "country": "United States",
+        "year": 1979,
+        "description": "1982 Kentucky Derby winner"
+    },
+    {
+        "id": "gate-dancer",
+        "name": "Gate Dancer",
+        "country": "United States",
+        "year": 1981,
+        "description": "1984 Preakness Stakes winner"
+    },
+    {
+        "id": "garden-path",
+        "name": "Garden Path",
+        "country": "Great Britain",
+        "year": 1941,
+        "description": "1944 2000 Guineas Stakes winner"
+    },
+    {
+        "id": "fusaichi-pandora",
+        "name": "Fusaichi Pandora",
+        "country": "Japan",
+        "year": 2003,
+        "description": "2006 Queen Elizabeth II Cup winner"
+    },
+    {
+        "id": "fusaichi-pegasus",
+        "name": "Fusaichi Pegasus",
+        "country": "United States",
+        "year": 1997,
+        "description": "2000 Kentucky Derby winner"
+    },
+    {
+        "id": "forever-unbridled",
+        "name": "Forever Unbridled",
+        "country": "United States",
+        "year": 2012,
+        "description": "2017 Breeders' cup Distaff winner, American champion 3-year-old dirt filly"
+    },
+    {
+        "id": "foolish-pleasure",
+        "name": "Foolish Pleasure",
+        "country": "United States",
+        "year": 1972,
+        "description": "Winner of the 1975 Kentucky Derby"
+    },
+    {
+        "id": "footstepsinthesand",
+        "name": "Footstepsinthesand",
+        "country": "Great Britain",
+        "year": 2002,
+        "description": "2005 2000 Guineas Stakes winner"
+    },
+    {
+        "id": "flyingbolt",
+        "name": "Flyingbolt",
+        "country": "Great Britain",
+        "year": 1959,
+        "description": "Widely considered as the second best steeplechase horseracer of all-time; stablemate of Arkle; Timeform rated 210. Rated 1 lb inferior to Arkle by the Official Handicapper"
+    },
+    {
+        "id": "flaming-page",
+        "name": "Flaming Page",
+        "country": "Canada",
+        "year": 1959,
+        "description": "Canadian Oaks and Queen's Plate winner in 1962. Best known as being the dam of Nijinsky."
+    },
+    {
+        "id": "fierceness",
+        "name": "Fierceness",
+        "country": "United States",
+        "year": 2021,
+        "description": "2023 Breeders' Cup Juvenile and 2024 Florida Derby & Travers Stakes winner"
+    },
+    {
+        "id": "falling-in-love",
+        "name": "Falling In Love",
+        "country": "Indonesia",
+        "year": 2023,
+        "description": "Indonesian racehorse"
+    },
+    {
+        "id": "faugh-a-ballagh",
+        "name": "Faugh-a-Ballagh",
+        "country": "Ireland",
+        "year": 1841,
+        "description": "1844 St Leger Stakes winner. An influential sire in both Britain and France after racing"
+    },
+    {
+        "id": "exterminator",
+        "name": "Exterminator",
+        "country": "United States",
+        "year": 1915,
+        "description": "Exceedingly popular \"iron horse\" of American racing history"
+    },
+    {
+        "id": "exaggerator",
+        "name": "Exaggerator",
+        "country": "United States",
+        "year": 2013,
+        "description": "Winner of the 2016 Preakness Stakes"
+    },
+    {
+        "id": "eight-belles",
+        "name": "Eight Belles",
+        "country": "United States",
+        "year": 2005,
+        "description": "First filly to win the Martha Washington Stakes, by a record 13½ lengths"
+    },
+    {
+        "id": "editor-s-note",
+        "name": "Editor's Note",
+        "country": "United States",
+        "year": 1993,
+        "description": "1996 Belmont Stakes winner"
+    },
+    {
+        "id": "echo-zulu",
+        "name": "Echo Zulu",
+        "country": "United States",
+        "year": 2019,
+        "description": "2021 Breeders' Cup Juvenile Fillies and American champion two-year-old filly"
+    },
+    {
+        "id": "dust-commander",
+        "name": "Dust Commander",
+        "country": "United States",
+        "year": 1967,
+        "description": "1970 Kentucky Derby winner"
+    },
+    {
+        "id": "drosselmeyer",
+        "name": "Drosselmeyer",
+        "country": "United States",
+        "year": 2007,
+        "description": "2010 Belmont Stakes and 2011 Breeders' Cup Classic winner"
+    },
+    {
+        "id": "dreaming-of-anna",
+        "name": "Dreaming of Anna",
+        "country": "United States",
+        "year": 2004,
+        "description": "Winner of the Breeders' Cup Juvenile Fillies in 2006, and named American champion 2-year-old filly"
+    },
+    {
+        "id": "dr-devious",
+        "name": "Dr Devious",
+        "country": "Ireland",
+        "year": 1989,
+        "description": "Winner of the 1992 Epsom Derby and Irish Champion Stakes"
+    },
+    {
+        "id": "do-deuce",
+        "name": "Do Deuce",
+        "country": "Japan",
+        "year": 2019,
+        "description": "2024 Japanese Horse of the Year, winner of the Japanese Derby and Arima Kinen"
+    },
+    {
+        "id": "djebel",
+        "name": "Djebel",
+        "country": "France",
+        "year": 1937,
+        "description": "French horse that won 15 of 22 races, including the Prix d'Essai and 2000 Guineas Stakes in 1940, and the Prix de l'Arc de Triomphe in 1942. Later a leading sire in France."
+    },
+    {
+        "id": "dayatthespa",
+        "name": "Dayatthespa",
+        "country": "United States",
+        "year": 2009,
+        "description": "2014 Breeders' Cup Filly & Mare Turf winner"
+    },
+    {
+        "id": "dangerous-midge",
+        "name": "Dangerous Midge",
+        "country": "United States",
+        "year": 2006,
+        "description": "American-bred British-trained horse that won the Breeders' Cup Turf in 2010"
+    },
+    {
+        "id": "daniel-o-rourke",
+        "name": "Daniel O'Rourke",
+        "country": "Great Britain",
+        "year": 1849,
+        "description": "1852 Epsom Derby winner"
+    },
+    {
+        "id": "dancing-in-silks",
+        "name": "Dancing in Silks",
+        "country": "United States",
+        "year": 2005,
+        "description": "2009 Breeders' Cup sprint winner, co-California horse of the year"
+    },
+    {
+        "id": "dance-in-the-dark",
+        "name": "Dance in the Dark",
+        "country": "Japan",
+        "year": 1993,
+        "description": "1996 Kikuka-shō winner."
+    },
+    {
+        "id": "da-tara",
+        "name": "Da' Tara",
+        "country": "United States",
+        "year": 2005,
+        "description": "2008 Belmont Stakes winner"
+    },
+    {
+        "id": "cryptoclearance",
+        "name": "Cryptoclearance",
+        "country": "United States",
+        "year": 1984,
+        "description": "Multiple Grade-1 stakes winner"
+    },
+    {
+        "id": "crucifix",
+        "name": "Crucifix",
+        "country": "Great Britain",
+        "year": 1837,
+        "description": "Winner of the 1000 Guineas Stakes, 2000 Guineas Stakes, and Epsom Oaks in 1840. A successful broodmare after racing"
+    },
+    {
+        "id": "creme-fraiche",
+        "name": "Creme Fraiche",
+        "country": "United States",
+        "year": 1982,
+        "description": "1985 Belmont Stakes winner"
+    },
+    {
+        "id": "count-turf",
+        "name": "Count Turf",
+        "country": "United States",
+        "year": 1948,
+        "description": "1951 Kentucky Derby winner"
+    },
+    {
+        "id": "cool-reception",
+        "name": "Cool Reception",
+        "country": "Canada",
+        "year": 1964,
+        "description": "Canadian Hall-of-Fame horse, won seven consecutive races as a two-year-old"
+    },
+    {
+        "id": "colonial-affair",
+        "name": "Colonial Affair",
+        "country": "United States",
+        "year": 1990,
+        "description": "1993 Belmont Stakes winner"
+    },
+    {
+        "id": "cloud-computing",
+        "name": "Cloud Computing",
+        "country": "United States",
+        "year": 2014,
+        "description": "2017 Preakness Stakes winner"
+    },
+    {
+        "id": "classic-cliche",
+        "name": "Classic Cliche",
+        "country": "Ireland",
+        "year": 1992,
+        "description": "1995 St Leger Stakes and 1996 Ascot Gold Cup winner"
+    },
+    {
+        "id": "classy-n-smart",
+        "name": "Classy 'n Smart",
+        "country": "Canada",
+        "year": 1981,
+        "description": "Winner of two legs of Canadian Triple Tiara, later leading broodmare in North America"
+    },
+    {
+        "id": "cherokee-run",
+        "name": "Cherokee Run",
+        "country": "United States",
+        "year": 1990,
+        "description": "1994 Breeders' Cup Sprint winner, American champion sprint horse"
+    },
+    {
+        "id": "cheval-grand",
+        "name": "Cheval Grand",
+        "country": "Japan",
+        "year": 2012,
+        "description": "Winner of the 2017 Japan Cup"
+    },
+    {
+        "id": "champagne-room",
+        "name": "Champagne Room",
+        "country": "United States",
+        "year": 2014,
+        "description": "2016 Breeders' Cup Juvenile Fillies winner"
+    },
+    {
+        "id": "cat-thief",
+        "name": "Cat Thief",
+        "country": "United States",
+        "year": 1996,
+        "description": "1999 Breeders' Cup Classic winner"
+    },
+    {
+        "id": "captain-cuttle",
+        "name": "Captain Cuttle",
+        "country": "Great Britain",
+        "year": 1919,
+        "description": "1922 Epsom Derby winner"
+    },
+    {
+        "id": "cajun-beat",
+        "name": "Cajun Beat",
+        "country": "United States",
+        "year": 2000,
+        "description": "2003 Breeders' Cup Sprint winner"
+    },
+    {
+        "id": "cut-above",
+        "name": "Cut Above",
+        "country": "Great Britain",
+        "year": 1978,
+        "description": "1981 St Leger Stakes winner"
+    },
+    {
+        "id": "calstone-light-o",
+        "name": "Calstone Light O",
+        "country": "Japan",
+        "year": 1998,
+        "description": "2004 Sprinters Stakes winner"
+    },
+    {
+        "id": "calidoscopio",
+        "name": "Calidoscopio",
+        "country": "Argentina",
+        "year": 2003,
+        "description": "Argentinian horse that won the Breeders' Cup Marathon in 2012"
+    },
+    {
+        "id": "caligula",
+        "name": "Caligula",
+        "country": "Ireland",
+        "year": 1917,
+        "description": "1920 St Leger Stakes winner"
+    },
+    {
+        "id": "buck-s-boy",
+        "name": "Buck's Boy",
+        "country": "United States",
+        "year": 1993,
+        "description": "1998 Breeders' Cup Turf winner and American champion male turf horse"
+    },
+    {
+        "id": "bubbling-over",
+        "name": "Bubbling Over",
+        "country": "United States",
+        "year": 1923,
+        "description": "1926 Kentucky Derby winner"
+    },
+    {
+        "id": "brian-s-time",
+        "name": "Brian's Time",
+        "country": "United States",
+        "year": 1985,
+        "description": "American-trained racehorse with a successful stud career in Japan, sire of Japanese Triple Crown winner Narita Brian"
+    },
+    {
+        "id": "bricks-and-mortar",
+        "name": "Bricks and Mortar",
+        "country": "United States",
+        "year": 2014,
+        "description": "2019 Breeders' Cup Turf winner and American Horse of the Year"
+    },
+    {
+        "id": "brokers-tip",
+        "name": "Brokers Tip",
+        "country": "United States",
+        "year": 1930,
+        "description": "1933 Kentucky Derby winner, only race horse whose sole win was the Kentucky Derby"
+    },
+    {
+        "id": "broomspun",
+        "name": "Broomspun",
+        "country": "United States",
+        "year": 1918,
+        "description": "1921 Preakness Stakes winner"
+    },
+    {
+        "id": "boucher",
+        "name": "Boucher",
+        "country": "United States",
+        "year": 1969,
+        "description": "1972 St Leger Stakes winner"
+    },
+    {
+        "id": "bow-echo",
+        "name": "Bow Echo",
+        "country": "Ireland",
+        "year": 2023,
+        "description": "2026 2000 Guineas Stakes and St James's Palace Stakes winner"
+    },
+    {
+        "id": "bowling-brook",
+        "name": "Bowling Brook",
+        "country": "Great Britain",
+        "year": 1895,
+        "description": "1898 Belmont Stakes winner"
+    },
+    {
+        "id": "bob-s-return",
+        "name": "Bob's Return",
+        "country": "Ireland",
+        "year": 1990,
+        "description": "1993 St Leger Stakes winner"
+    },
+    {
+        "id": "black-tie-affair",
+        "name": "Black Tie Affair",
+        "country": "Ireland",
+        "year": 1986,
+        "description": "1991 Breeders' Cup Classic winner and American Horse of the Year"
+    },
+    {
+        "id": "biwa-hayahide",
+        "name": "Biwa Hayahide",
+        "country": "Japan",
+        "year": 1990,
+        "description": "Winner of the 1993 Kikuka-shō, 1994 Tennō Shō (Spring), and 1994 Takarazuka Kinen"
+    },
+    {
+        "id": "bee-bee-bee",
+        "name": "Bee Bee Bee",
+        "country": "United States",
+        "year": 1969,
+        "description": "1972 Preakness Stakes winner"
+    },
+    {
+        "id": "behave-yourself",
+        "name": "Behave Yourself",
+        "country": "United States",
+        "year": 1918,
+        "description": "1921 Kentucky Derby winner"
+    },
+    {
+        "id": "better-talk-now",
+        "name": "Better Talk Now",
+        "country": "United States",
+        "year": 1999,
+        "description": "Five-time grade 1 stakes winner, including 2004 Breeders' Cup Turf"
+    },
+    {
+        "id": "big-buck-s",
+        "name": "Big Buck's",
+        "country": "France",
+        "year": 2003,
+        "description": "National Hunt horse that won the World Hurdle and Liverpool Hurdle four years in a row (2009–2012)"
+    },
+    {
+        "id": "bet-twice",
+        "name": "Bet Twice",
+        "country": "United States",
+        "year": 1984,
+        "description": "1987 Belmont Stakes winner"
+    },
+    {
+        "id": "bellagio-opera",
+        "name": "Bellagio Opera",
+        "country": "Japan",
+        "year": 2020,
+        "description": "2024 and 2025 Ōsaka Hai winner"
+    },
+    {
+        "id": "battle-of-midway",
+        "name": "Battle of Midway",
+        "country": "United States",
+        "year": 2014,
+        "description": "2017 Breeders' Cup Dirt Mile winner"
+    },
+    {
+        "id": "baden-baden",
+        "name": "Baden-Baden",
+        "country": "United States",
+        "year": 1874,
+        "description": "1877 Kentucky Derby winner"
+    },
+    {
+        "id": "awesome-again",
+        "name": "Awesome Again",
+        "country": "Canada",
+        "year": 1994,
+        "description": "winner of the 1997 Queen's Plate, Travers Stakes & Super Derby, 1998 Whitney Handicap and Breeders' Cup Classic"
+    },
+    {
+        "id": "arts-and-letters",
+        "name": "Arts and Letters",
+        "country": "United States",
+        "year": 1966,
+        "description": "1969 Belmont Stakes winner and American Horse of the Year"
+    },
+    {
+        "id": "artie-schiller",
+        "name": "Artie Schiller",
+        "country": "United States",
+        "year": 2001,
+        "description": "2005 Breeders' Cup Mile winner"
+    },
+    {
+        "id": "arctic-cosmos",
+        "name": "Arctic Cosmos",
+        "country": "United States",
+        "year": 2007,
+        "description": "2010 St Leger Stakes winner"
+    },
+    {
+        "id": "angel-of-empire",
+        "name": "Angel of Empire",
+        "country": "United States",
+        "year": 2020,
+        "description": "2023 Arkansas Derby winner"
+    },
+    {
+        "id": "allabaculia",
+        "name": "Allabaculia",
+        "country": "Great Britain",
+        "year": 1773,
+        "description": "Winner of the inaugural St Leger Stakes in 1776"
+    },
+    {
+        "id": "altisidora",
+        "name": "Altisidora",
+        "country": "Great Britain",
+        "year": 1810,
+        "description": "1813 St Leger Stakes winner"
+    },
+    {
+        "id": "aloma-s-ruler",
+        "name": "Aloma's Ruler",
+        "country": "United States",
+        "year": 1979,
+        "description": "1982 Preakness Stakes winner"
+    },
+    {
+        "id": "alan-a-dale",
+        "name": "Alan-a-Dale",
+        "country": "United States",
+        "year": 1899,
+        "description": "1902 Kentucky Derby winner"
+    },
+    {
+        "id": "agnes-digital",
+        "name": "Agnes Digital",
+        "country": "United States",
+        "year": 1997,
+        "description": "American-born Japanese racehorse known for winning the 2001 Tennō Shō (Autumn), the 2001 Hong Kong Cup, and the 2003 Yasuda Kinen, as well as his ability to run on dirt surfaces just as well as turf"
+    },
+    {
+        "id": "afleet-again",
+        "name": "Afleet Again",
+        "country": "United States",
+        "year": 2007,
+        "description": "2011 Breeders' Cup Marathon winner"
+    },
+    {
+        "id": "admire-groove",
+        "name": "Admire Groove",
+        "country": "Japan",
+        "year": 2000,
+        "description": "Winner of the 2003 and 2004 Queen Elizabeth II Commemorative Cup"
+    },
+    {
+        "id": "admiral-s-voyage",
+        "name": "Admiral's Voyage",
+        "country": "United States",
+        "year": 1959,
+        "description": "American multiple-stakes winner"
+    },
+    {
+        "id": "adam-s-apple",
+        "name": "Adam's Apple",
+        "country": "Great Britain",
+        "year": 1924,
+        "description": "1927 2000 Guineas Stakes winner"
+    },
+    {
+        "id": "action-this-day",
+        "name": "Action This Day",
+        "country": "United States",
+        "year": 2001,
+        "description": "2003 Breeders' Cup Juvenile winner"
+    },
+    {
+        "id": "ace-impact",
+        "name": "Ace Impact",
+        "country": "Ireland",
+        "year": 2020,
+        "description": "Undefeated winner of the 2023 Prix de l'Arc de Triomphe"
+    },
+    {
+        "id": "ack-ack",
+        "name": "Ack Ack",
+        "country": "United States",
+        "year": 1966,
+        "description": "1971 American Horse of the Year"
+    },
+    {
+        "id": "aboyeur",
+        "name": "Aboyeur",
+        "country": "Ireland",
+        "year": 1910,
+        "description": "1913 Epsom Derby winner"
+    },
+    {
+        "id": "beauty-generation",
+        "name": "Beauty Generation",
+        "country": "New Zealand",
+        "year": 2012,
+        "description": "New Zealand-bred horse that saw success in Hong Kong, winning the 2017 & 2018 Hong Kong Mile, 2018 and 2019 Champions Mile, 2018–2020 Queen's Silver Jubilee Cup, and 2019 Hong Kong Stewards' Cup. Hong Kong Horse of the Year in 2018 and 2019"
+    },
+    {
+        "id": "ecoro-duel",
+        "name": "Ecoro Duel",
+        "country": "Japan",
+        "year": 2019,
+        "description": "Steeplechase race horse who won four J-G1 races, including the Nakayama Grand Jump twice (2025, 2026), becoming the third horse in JRA history to win three J-G1 steeplechase races"
+    },
+    {
+        "id": "eishin-flash",
+        "name": "Eishin Flash",
+        "country": "Japan",
+        "year": 2007,
+        "description": "Winner of the 2010 Tokyo Yūshun and 2012 Tennō Shō (Autumn)"
+    },
+    {
+        "id": "epiphaneia",
+        "name": "Epiphaneia",
+        "country": "Japan",
+        "year": 2010,
+        "description": "Won the 2013 Kikuka Sho and 2014 Japan Cup; sired the aforementioned Efforia and Daring Tact"
+    },
+    {
+        "id": "dr-freeland",
+        "name": "Dr. Freeland",
+        "country": "United States",
+        "year": 1926,
+        "description": "1929 Preakness Stakes winner"
+    },
+    {
+        "id": "hishi-amazon",
+        "name": "Hishi Amazon",
+        "country": "Japan",
+        "year": 1991,
+        "description": "Japanese mare known for her strong placements in many races, including several against colts, with victories in the 1993 Hanshin Sansai Himba Stakes and 1994 Queen Elizabeth II Commemorative Cup; winner of the JRA awards for best two-year-old and three-year-old fillies"
+    },
+    {
+        "id": "hishi-miracle",
+        "name": "Hishi Miracle",
+        "country": "Japan",
+        "year": 1999,
+        "description": "Winner of the Kikuka Sho in 2002 and the Spring Tennō Shō (Spring) and Takarazuka Kinen in 2003"
+    },
+    {
+        "id": "inari-one",
+        "name": "Inari One",
+        "country": "Japan",
+        "year": 1984,
+        "description": "Japanese winner on both dirt and turf, with victories in the Tokyo Daishōten, Spring Tennō Shō, Takarazuka Kinen, and Arima Kinen"
+    },
+    {
+        "id": "ines-fujin",
+        "name": "Ines Fujin",
+        "country": "Japan",
+        "year": 1987,
+        "description": "Winner of the 1989 Asahi Hai Futurity Stakes and 1990 Tokyo Yūshun"
+    },
+    {
+        "id": "kitasan-black",
+        "name": "Kitasan Black",
+        "country": "Japan",
+        "year": 2012,
+        "description": "Won 7 Grade 1 races in Japan including the Kikuka Sho, Tenno Sho (Spring) twice, and Tenno Sho (Autumn), owned by famous enka singer Saburo Kitajima; sire of Equinox and Croix du Nord"
+    },
+    {
+        "id": "silence-suzuka",
+        "name": "Silence Suzuka",
+        "country": "Japan",
+        "year": 1994,
+        "description": "Winner of the 1998 Takarazuka Kinen, known for an unusually aggressive front-running style, whose legs broke in the Tenno Sho that same year, leading to his untimely euthanization."
+    },
+    {
+        "id": "special-week",
+        "name": "Special Week",
+        "country": "Japan",
+        "year": 1995,
+        "description": "1998 Tokyo Yūshun winner, as well as the Japan Cup and both Tennō Shōs, sire of Buena Vista"
+    }
+]
