@@ -2,8 +2,13 @@
 // src/pages/index.astro
 import Layout from '../layouts/Layout.astro';
 import NameQuiz from '@/components/NameQuiz';
+import { getCollection } from "astro:content";
+
+const ships = await getCollection("ships");
+const horses = await getCollection("horses");
+const books = await getCollection("books");
 ---
 
 <Layout>
-	<NameQuiz client:load />
+	<NameQuiz client:load ships={ships} horses={horses} books={books} />
 </Layout>
